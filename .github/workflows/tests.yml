@@ -45,7 +45,9 @@ jobs:
       - name: Install dependencies
         run: |
           composer require "laravel/framework:^${{ matrix.laravel }}.0" "orchestra/testbench:${{ matrix.testbench }}" --dev --no-interaction --no-update
-          composer update --prefer-dist --no-interaction --no-progress
+          # Laravel 8 to 11 are end of life and every release has open advisories, which
+          # Composer refuses to install by default; 7.x still supports them, so test them.
+          composer update --prefer-dist --no-interaction --no-progress --no-security-blocking
 
       - name: Run tests
         run: vendor/bin/phpunit
