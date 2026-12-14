@@ -50,7 +50,8 @@ jobs:
 
   databases:
     name: ${{ matrix.database }}
-    runs-on: ubuntu-latest
+    # Microsoft's ODBC driver (needed by pdo_sqlsrv) is published for Ubuntu 24.04.
+    runs-on: ubuntu-24.04
 
     strategy:
       fail-fast: false
@@ -88,6 +89,14 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+
+      - name: Install the SQL Server ODBC driver
+        if: matrix.database == 'sqlsrv'
+        run: |
+          curl -fsSL https://packages.microsoft.com/keys/microsoft.asc | sudo gpg --dearmor --yes -o /usr/share/keyrings/microsoft-prod.gpg
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/prod.list | sudo tee /etc/apt/sources.list.d/mssql-release.list
+          sudo apt-get update
+          sudo ACCEPT_EULA=Y apt-get install -y msodbcsql18
 
       - uses: shivammathur/setup-php@v2
         with:
