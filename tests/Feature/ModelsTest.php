@@ -46,7 +46,8 @@ class ModelsTest extends TestCase
         $expected = array_count_values(array_column(self::dataset('cities'), 'department_id'));
 
         foreach (Department::withCount('cities')->get() as $department) {
-            $this->assertSame($expected[$department->id] ?? 0, $department->cities_count, $department->name);
+            // pdo_sqlsrv returns aggregates as strings.
+            $this->assertSame($expected[$department->id] ?? 0, (int) $department->cities_count, $department->name);
         }
     }
 
