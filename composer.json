@@ -1,7 +1,7 @@
 {
     "name": "zrkb/paraguay-regions",
-    "description": "Laravel Migration Files for Paraguay Regions",
-    "keywords": [ "laravel", "php", "paraguay", "regions", "asuncion"],
+    "description": "Departments, cities and neighborhoods of Paraguay for Laravel: migration, Eloquent models and seed data",
+    "keywords": ["laravel", "php", "paraguay", "regions", "departments", "cities", "neighborhoods", "asuncion"],
     "license": "MIT",
     "authors": [
         {
@@ -10,14 +10,26 @@
         }
     ],
     "require": {
-        "php": "^7.3|^8.0",
-        "illuminate/database": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
-        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0"
+        "php": "^8.2",
+        "illuminate/console": "^12.77|^13.46",
+        "illuminate/database": "^12.77|^13.46",
+        "illuminate/support": "^12.77|^13.46"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0|^11.0"
     },
     "autoload": {
         "psr-4": {
             "Paraguay\\Regions\\": "src"
         }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Paraguay\\Regions\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
     },
     "extra": {
         "laravel": {
@@ -28,7 +40,5 @@
     },
     "config": {
         "sort-packages": true
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true
+    }
 }

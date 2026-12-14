@@ -1,2262 +1,3320 @@
 [
-    {
-        "id": 1,
-        "city_id": 1,
-        "name": "Banco San Miguel"
-    },
-    {
-        "id": 2,
-        "city_id": 1,
-        "name": "Bañado Cará Cará"
-    },
-    {
-        "id": 3,
-        "city_id": 1,
-        "name": "Barrio Obrero"
-    },
-    {
-        "id": 4,
-        "city_id": 1,
-        "name": "Bella Vista"
-    },
-    {
-        "id": 5,
-        "city_id": 1,
-        "name": "Botánico"
-    },
-    {
-        "id": 6,
-        "city_id": 1,
-        "name": "Cañada del Ybyray"
-    },
-    {
-        "id": 7,
-        "city_id": 1,
-        "name": "Ciudad Nueva"
-    },
-    {
-        "id": 8,
-        "city_id": 1,
-        "name": "Dr. Francia"
-    },
-    {
-        "id": 9,
-        "city_id": 1,
-        "name": "La Encarnación"
-    },
-    {
-        "id": 10,
-        "city_id": 1,
-        "name": "General Caballero"
-    },
-    {
-        "id": 11,
-        "city_id": 1,
-        "name": "General Díaz"
-    },
-    {
-        "id": 12,
-        "city_id": 1,
-        "name": "Herrera (Asunción)"
-    },
-    {
-        "id": 13,
-        "city_id": 1,
-        "name": "Barrio Hipódromo"
-    },
-    {
-        "id": 14,
-        "city_id": 1,
-        "name": "Itá Enramada"
-    },
-    {
-        "id": 15,
-        "city_id": 1,
-        "name": "Itá Pytã Punta"
-    },
-    {
-        "id": 16,
-        "city_id": 1,
-        "name": "Barrio Jara"
-    },
-    {
-        "id": 17,
-        "city_id": 1,
-        "name": "Jukyty"
-    },
-    {
-        "id": 18,
-        "city_id": 1,
-        "name": "Carlos A. López"
-    },
-    {
-        "id": 19,
-        "city_id": 1,
-        "name": "La Catedral"
-    },
-    {
-        "id": 20,
-        "city_id": 1,
-        "name": "Las Lomas"
-    },
-    {
-        "id": 21,
-        "city_id": 1,
-        "name": "Loma Pytá"
-    },
-    {
-        "id": 22,
-        "city_id": 1,
-        "name": "Los Laureles"
-    },
-    {
-        "id": 23,
-        "city_id": 1,
-        "name": "Madame Lynch"
-    },
-    {
-        "id": 24,
-        "city_id": 1,
-        "name": "Manorá"
-    },
-    {
-        "id": 25,
-        "city_id": 1,
-        "name": "Mariscal Estigarribia"
-    },
-    {
-        "id": 26,
-        "city_id": 1,
-        "name": "Mariscal López"
-    },
-    {
-        "id": 27,
-        "city_id": 1,
-        "name": "Mbocayaty"
-    },
-    {
-        "id": 28,
-        "city_id": 1,
-        "name": "Mburicaó"
-    },
-    {
-        "id": 29,
-        "city_id": 1,
-        "name": "Mburucuyá"
-    },
-    {
-        "id": 30,
-        "city_id": 1,
-        "name": "Las Mercedes"
-    },
-    {
-        "id": 31,
-        "city_id": 1,
-        "name": "Nazareth"
-    },
-    {
-        "id": 32,
-        "city_id": 1,
-        "name": "Ñu Guazú"
-    },
-    {
-        "id": 33,
-        "city_id": 1,
-        "name": "Pettirossi"
-    },
-    {
-        "id": 34,
-        "city_id": 1,
-        "name": "Pinozá"
-    },
-    {
-        "id": 35,
-        "city_id": 1,
-        "name": "Roberto L. Pettit"
-    },
-    {
-        "id": 36,
-        "city_id": 1,
-        "name": "Recoleta"
-    },
-    {
-        "id": 37,
-        "city_id": 1,
-        "name": "Republicano"
-    },
-    {
-        "id": 38,
-        "city_id": 1,
-        "name": "Ricardo Brugada"
-    },
-    {
-        "id": 39,
-        "city_id": 1,
-        "name": "Sajonia"
-    },
-    {
-        "id": 40,
-        "city_id": 1,
-        "name": "Salvador del Mundo"
-    },
-    {
-        "id": 41,
-        "city_id": 1,
-        "name": "San Antonio"
-    },
-    {
-        "id": 42,
-        "city_id": 1,
-        "name": "San Blas"
-    },
-    {
-        "id": 43,
-        "city_id": 1,
-        "name": "San Cayetano"
-    },
-    {
-        "id": 44,
-        "city_id": 1,
-        "name": "San Cristóbal"
-    },
-    {
-        "id": 45,
-        "city_id": 1,
-        "name": "San Jorge"
-    },
-    {
-        "id": 46,
-        "city_id": 1,
-        "name": "San Juan"
-    },
-    {
-        "id": 47,
-        "city_id": 1,
-        "name": "San Pablo"
-    },
-    {
-        "id": 48,
-        "city_id": 1,
-        "name": "San Roque"
-    },
-    {
-        "id": 49,
-        "city_id": 1,
-        "name": "San Vicente"
-    },
-    {
-        "id": 50,
-        "city_id": 1,
-        "name": "Santa Ana"
-    },
-    {
-        "id": 51,
-        "city_id": 1,
-        "name": "Santa Librada"
-    },
-    {
-        "id": 52,
-        "city_id": 1,
-        "name": "Santa María"
-    },
-    {
-        "id": 53,
-        "city_id": 1,
-        "name": "Santa Rosa"
-    },
-    {
-        "id": 54,
-        "city_id": 1,
-        "name": "Santísima Trinidad"
-    },
-    {
-        "id": 55,
-        "city_id": 1,
-        "name": "Santo Domingo"
-    },
-    {
-        "id": 56,
-        "city_id": 1,
-        "name": "Tablada Nueva"
-    },
-    {
-        "id": 57,
-        "city_id": 1,
-        "name": "Tacumbú"
-    },
-    {
-        "id": 58,
-        "city_id": 1,
-        "name": "Tembetary"
-    },
-    {
-        "id": 59,
-        "city_id": 1,
-        "name": "Terminal"
-    },
-    {
-        "id": 60,
-        "city_id": 1,
-        "name": "Villa Aurelia"
-    },
-    {
-        "id": 61,
-        "city_id": 1,
-        "name": "Villa Morra"
-    },
-    {
-        "id": 62,
-        "city_id": 1,
-        "name": "Virgen de Fátima"
-    },
-    {
-        "id": 63,
-        "city_id": 1,
-        "name": "Virgen de la Asunción"
-    },
-    {
-        "id": 64,
-        "city_id": 1,
-        "name": "Virgen del Huerto"
-    },
-    {
-        "id": 65,
-        "city_id": 1,
-        "name": "Vista Alegre"
-    },
-    {
-        "id": 66,
-        "city_id": 1,
-        "name": "Ycuá Satí"
-    },
-    {
-        "id": 67,
-        "city_id": 1,
-        "name": "Ytay"
-    },
-    {
-        "id": 68,
-        "city_id": 1,
-        "name": "Zeballos Cué"
-    },
-    {
-        "id": 69,
-        "city_id": 94,
-        "name": "Campo Grande"
-    },
-    {
-        "id": 70,
-        "city_id": 94,
-        "name": "Laurelty"
-    },
-    {
-        "id": 71,
-        "city_id": 94,
-        "name": "Hugua de seda"
-    },
-    {
-        "id": 72,
-        "city_id": 94,
-        "name": "Isla Bogado"
-    },
-    {
-        "id": 73,
-        "city_id": 94,
-        "name": "Cañada San Rafael"
-    },
-    {
-        "id": 74,
-        "city_id": 94,
-        "name": "Costa Sosa"
-    },
-    {
-        "id": 75,
-        "city_id": 94,
-        "name": "Ykuá Duré"
-    },
-    {
-        "id": 76,
-        "city_id": 94,
-        "name": "Maka'i"
-    },
-    {
-        "id": 77,
-        "city_id": 94,
-        "name": "Jaguareté Corá"
-    },
-    {
-        "id": 78,
-        "city_id": 94,
-        "name": "Maramburé"
-    },
-    {
-        "id": 79,
-        "city_id": 94,
-        "name": "Primer Barrio"
-    },
-    {
-        "id": 80,
-        "city_id": 94,
-        "name": "Segundo Barrio"
-    },
-    {
-        "id": 81,
-        "city_id": 94,
-        "name": "Tercer Barrio"
-    },
-    {
-        "id": 82,
-        "city_id": 94,
-        "name": "Cuarto Barrio"
-    },
-    {
-        "id": 83,
-        "city_id": 94,
-        "name": "Zárate Isla"
-    },
-    {
-        "id": 84,
-        "city_id": 94,
-        "name": "Loma Merlo"
-    },
-    {
-        "id": 85,
-        "city_id": 94,
-        "name": "Ykuá Karanda'y"
-    },
-    {
-        "id": 86,
-        "city_id": 94,
-        "name": "Y ka'a"
-    },
-    {
-        "id": 87,
-        "city_id": 94,
-        "name": "Mora Kue"
-    },
-    {
-        "id": 88,
-        "city_id": 94,
-        "name": "Cañada Garay"
-    },
-    {
-        "id": 89,
-        "city_id": 94,
-        "name": "Yukyry"
-    },
-    {
-        "id": 90,
-        "city_id": 94,
-        "name": "Itá Angu'a"
-    },
-    {
-        "id": 91,
-        "city_id": 94,
-        "name": "Marin Ka'aguy"
-    },
-    {
-        "id": 92,
-        "city_id": 94,
-        "name": "Tarumandy"
-    },
-    {
-        "id": 93,
-        "city_id": 94,
-        "name": "Itapuami 1"
-    },
-    {
-        "id": 94,
-        "city_id": 94,
-        "name": "Itapuami 2"
-    },
-    {
-        "id": 95,
-        "city_id": 94,
-        "name": "Tarumandy del Rio Salado"
-    },
-    {
-        "id": 96,
-        "city_id": 94,
-        "name": "Nueva Asunción"
-    },
-    {
-        "id": 97,
-        "city_id": 87,
-        "name": "Campo Grande"
-    },
-    {
-        "id": 98,
-        "city_id": 87,
-        "name": "Laurelty"
-    },
-    {
-        "id": 99,
-        "city_id": 87,
-        "name": "Hugua de seda"
-    },
-    {
-        "id": 100,
-        "city_id": 87,
-        "name": "Isla Bogado"
-    },
-    {
-        "id": 101,
-        "city_id": 87,
-        "name": "Cañada San Rafael"
-    },
-    {
-        "id": 102,
-        "city_id": 87,
-        "name": "Costa Sosa"
-    },
-    {
-        "id": 103,
-        "city_id": 87,
-        "name": "Ykuá Duré"
-    },
-    {
-        "id": 104,
-        "city_id": 87,
-        "name": "Maka'i"
-    },
-    {
-        "id": 105,
-        "city_id": 87,
-        "name": "Jaguareté Corá"
-    },
-    {
-        "id": 106,
-        "city_id": 87,
-        "name": "Maramburé"
-    },
-    {
-        "id": 107,
-        "city_id": 87,
-        "name": "Primer Barrio"
-    },
-    {
-        "id": 108,
-        "city_id": 87,
-        "name": "Segundo Barrio"
-    },
-    {
-        "id": 109,
-        "city_id": 87,
-        "name": "Tercer Barrio"
-    },
-    {
-        "id": 110,
-        "city_id": 87,
-        "name": "Cuarto Barrio"
-    },
-    {
-        "id": 111,
-        "city_id": 87,
-        "name": "Zárate Isla"
-    },
-    {
-        "id": 112,
-        "city_id": 87,
-        "name": "Loma Merlo"
-    },
-    {
-        "id": 113,
-        "city_id": 87,
-        "name": "Ykuá Karanda'y"
-    },
-    {
-        "id": 114,
-        "city_id": 87,
-        "name": "Y ka'a"
-    },
-    {
-        "id": 115,
-        "city_id": 87,
-        "name": "Mora Kue"
-    },
-    {
-        "id": 116,
-        "city_id": 87,
-        "name": "Cañada Garay"
-    },
-    {
-        "id": 117,
-        "city_id": 87,
-        "name": "Yukyry"
-    },
-    {
-        "id": 118,
-        "city_id": 87,
-        "name": "Itá Angu'a"
-    },
-    {
-        "id": 119,
-        "city_id": 87,
-        "name": "Marin Ka'aguy"
-    },
-    {
-        "id": 120,
-        "city_id": 87,
-        "name": "Tarumandy"
-    },
-    {
-        "id": 121,
-        "city_id": 87,
-        "name": "Itapuami 1"
-    },
-    {
-        "id": 122,
-        "city_id": 87,
-        "name": "Itapuami 2"
-    },
-    {
-        "id": 123,
-        "city_id": 87,
-        "name": "Tarumandy del Rio Salado"
-    },
-    {
-        "id": 124,
-        "city_id": 87,
-        "name": "Nueva Asunción"
-    },
-    {
-        "id": 125,
-        "city_id": 92,
-        "name": "Palomar"
-    },
-    {
-        "id": 126,
-        "city_id": 92,
-        "name": "San Rafael"
-    },
-    {
-        "id": 127,
-        "city_id": 92,
-        "name": "Santo Domingo"
-    },
-    {
-        "id": 128,
-        "city_id": 92,
-        "name": "Panambireta"
-    },
-    {
-        "id": 129,
-        "city_id": 92,
-        "name": "Pilar"
-    },
-    {
-        "id": 130,
-        "city_id": 92,
-        "name": "La Victoria"
-    },
-    {
-        "id": 131,
-        "city_id": 92,
-        "name": "Santa Lucía"
-    },
-    {
-        "id": 132,
-        "city_id": 92,
-        "name": "Santa Luisa"
-    },
-    {
-        "id": 133,
-        "city_id": 92,
-        "name": "Valle Ybate"
-    },
-    {
-        "id": 134,
-        "city_id": 92,
-        "name": "Mariscal López"
-    },
-    {
-        "id": 135,
-        "city_id": 92,
-        "name": "Felicidad"
-    },
-    {
-        "id": 136,
-        "city_id": 92,
-        "name": "Cuatro Mojones"
-    },
-    {
-        "id": 137,
-        "city_id": 92,
-        "name": "Santa Rosa I"
-    },
-    {
-        "id": 138,
-        "city_id": 92,
-        "name": "Valle Apu'a I"
-    },
-    {
-        "id": 139,
-        "city_id": 92,
-        "name": "Valle Apu'a II"
-    },
-    {
-        "id": 140,
-        "city_id": 92,
-        "name": "Villa Cerro Corá"
-    },
-    {
-        "id": 141,
-        "city_id": 92,
-        "name": "Villa Virginia"
-    },
-    {
-        "id": 142,
-        "city_id": 92,
-        "name": "Centro"
-    },
-    {
-        "id": 143,
-        "city_id": 92,
-        "name": "Santa Rosa II"
-    },
-    {
-        "id": 144,
-        "city_id": 92,
-        "name": "Kennedy"
-    },
-    {
-        "id": 145,
-        "city_id": 92,
-        "name": "Cañada San Miguel"
-    },
-    {
-        "id": 146,
-        "city_id": 92,
-        "name": "Parques del Yacht"
-    },
-    {
-        "id": 147,
-        "city_id": 92,
-        "name": "Mbachio I"
-    },
-    {
-        "id": 148,
-        "city_id": 92,
-        "name": "Mbachio II"
-    },
-    {
-        "id": 149,
-        "city_id": 92,
-        "name": "San Antonio"
-    },
-    {
-        "id": 150,
-        "city_id": 92,
-        "name": "San Roque González"
-    },
-    {
-        "id": 151,
-        "city_id": 92,
-        "name": "San Isidro"
-    },
-    {
-        "id": 152,
-        "city_id": 92,
-        "name": "Puerto Pabla"
-    },
-    {
-        "id": 153,
-        "city_id": 95,
-        "name": "Surubi'i"
-    },
-    {
-        "id": 154,
-        "city_id": 95,
-        "name": "Universo"
-    },
-    {
-        "id": 155,
-        "city_id": 95,
-        "name": "Arecayá"
-    },
-    {
-        "id": 156,
-        "city_id": 95,
-        "name": "Ka'aguy Kupe"
-    },
-    {
-        "id": 157,
-        "city_id": 95,
-        "name": "Monseñor Bogarín"
-    },
-    {
-        "id": 158,
-        "city_id": 95,
-        "name": "San Luis"
-    },
-    {
-        "id": 159,
-        "city_id": 95,
-        "name": "La Asunción"
-    },
-    {
-        "id": 160,
-        "city_id": 95,
-        "name": "San Blas"
-    },
-    {
-        "id": 161,
-        "city_id": 95,
-        "name": "Remanso"
-    },
-    {
-        "id": 162,
-        "city_id": 95,
-        "name": "María Auxiliadora"
-    },
-    {
-        "id": 163,
-        "city_id": 95,
-        "name": "Central"
-    },
-    {
-        "id": 164,
-        "city_id": 95,
-        "name": "Villa Margarita"
-    },
-    {
-        "id": 165,
-        "city_id": 95,
-        "name": "Bañado"
-    },
-    {
-        "id": 166,
-        "city_id": 95,
-        "name": "Rosa Mística"
-    },
-    {
-        "id": 167,
-        "city_id": 95,
-        "name": "Defensores del Chaco"
-    },
-    {
-        "id": 168,
-        "city_id": 95,
-        "name": "San Jorge"
-    },
-    {
-        "id": 169,
-        "city_id": 95,
-        "name": "San Ramón"
-    },
-    {
-        "id": 170,
-        "city_id": 95,
-        "name": "Caacupemí"
-    },
-    {
-        "id": 171,
-        "city_id": 99,
-        "name": "San Miguel"
-    },
-    {
-        "id": 172,
-        "city_id": 99,
-        "name": "Laurelty"
-    },
-    {
-        "id": 173,
-        "city_id": 99,
-        "name": "Santo Rey"
-    },
-    {
-        "id": 174,
-        "city_id": 99,
-        "name": "Virgen de los Remedios"
-    },
-    {
-        "id": 175,
-        "city_id": 99,
-        "name": "San Pedro - Ñu Porá"
-    },
-    {
-        "id": 176,
-        "city_id": 99,
-        "name": "San Ramón"
-    },
-    {
-        "id": 177,
-        "city_id": 99,
-        "name": "Santa Lucía"
-    },
-    {
-        "id": 178,
-        "city_id": 99,
-        "name": "Las Mercedes"
-    },
-    {
-        "id": 179,
-        "city_id": 99,
-        "name": "San José"
-    },
-    {
-        "id": 180,
-        "city_id": 99,
-        "name": "Santa María"
-    },
-    {
-        "id": 181,
-        "city_id": 99,
-        "name": "Villa Laurelty"
-    },
-    {
-        "id": 182,
-        "city_id": 99,
-        "name": "San Juan Calle'i"
-    },
-    {
-        "id": 183,
-        "city_id": 99,
-        "name": "Sagrada Familia"
-    },
-    {
-        "id": 184,
-        "city_id": 99,
-        "name": "San Francisco"
-    },
-    {
-        "id": 185,
-        "city_id": 99,
-        "name": "San Isidro"
-    },
-    {
-        "id": 186,
-        "city_id": 99,
-        "name": "Villa Amelia"
-    },
-    {
-        "id": 187,
-        "city_id": 99,
-        "name": "Villa Universitaria"
-    },
-    {
-        "id": 188,
-        "city_id": 99,
-        "name": "San Pedro"
-    },
-    {
-        "id": 189,
-        "city_id": 99,
-        "name": "San Blas"
-    },
-    {
-        "id": 190,
-        "city_id": 99,
-        "name": "Corazón de Jesús"
-    },
-    {
-        "id": 191,
-        "city_id": 99,
-        "name": "Inmaculada"
-    },
-    {
-        "id": 192,
-        "city_id": 99,
-        "name": "Barcequillo"
-    },
-    {
-        "id": 193,
-        "city_id": 99,
-        "name": "Espíritu Santo"
-    },
-    {
-        "id": 194,
-        "city_id": 99,
-        "name": "Villa del Agrónomo"
-    },
-    {
-        "id": 195,
-        "city_id": 99,
-        "name": "Santo Tomás"
-    },
-    {
-        "id": 196,
-        "city_id": 99,
-        "name": "Ntra. Sra. de la Asunción"
-    },
-    {
-        "id": 197,
-        "city_id": 99,
-        "name": "San Rafael"
-    },
-    {
-        "id": 198,
-        "city_id": 99,
-        "name": "San Roque"
-    },
-    {
-        "id": 199,
-        "city_id": 99,
-        "name": "San Antonio"
-    },
-    {
-        "id": 200,
-        "city_id": 99,
-        "name": "María Auxiliadora"
-    },
-    {
-        "id": 201,
-        "city_id": 99,
-        "name": "Fátima"
-    },
-    {
-        "id": 202,
-        "city_id": 99,
-        "name": "Santa Librada"
-    },
-    {
-        "id": 203,
-        "city_id": 99,
-        "name": "San Luis"
-    },
-    {
-        "id": 204,
-        "city_id": 99,
-        "name": "Florida"
-    },
-    {
-        "id": 205,
-        "city_id": 99,
-        "name": "La Encarnación"
-    },
-    {
-        "id": 206,
-        "city_id": 99,
-        "name": "San Felipe"
-    },
-    {
-        "id": 207,
-        "city_id": 99,
-        "name": "Miraflores"
-    },
-    {
-        "id": 208,
-        "city_id": 99,
-        "name": "Capilla del Monte"
-    },
-    {
-        "id": 209,
-        "city_id": 99,
-        "name": "Villa Industrial"
-    },
-    {
-        "id": 210,
-        "city_id": 99,
-        "name": "Los Nogales"
-    },
-    {
-        "id": 211,
-        "city_id": 99,
-        "name": "San Juan"
-    },
-    {
-        "id": 212,
-        "city_id": 99,
-        "name": "Lucerito"
-    },
-    {
-        "id": 213,
-        "city_id": 99,
-        "name": "Santa Ana"
-    },
-    {
-        "id": 214,
-        "city_id": 99,
-        "name": "Santa Cruz"
-    },
-    {
-        "id": 215,
-        "city_id": 99,
-        "name": "Lérida"
-    },
-    {
-        "id": 216,
-        "city_id": 99,
-        "name": "Tayazuapé"
-    },
-    {
-        "id": 217,
-        "city_id": 99,
-        "name": "Nueva Aurora"
-    },
-    {
-        "id": 218,
-        "city_id": 99,
-        "name": "Reducto"
-    },
-    {
-        "id": 219,
-        "city_id": 99,
-        "name": "Rincón"
-    },
-    {
-        "id": 220,
-        "city_id": 99,
-        "name": "Virgen del Rosario"
-    },
-    {
-        "id": 221,
-        "city_id": 99,
-        "name": "La Victoria"
-    },
-    {
-        "id": 222,
-        "city_id": 99,
-        "name": "Anahí"
-    },
-    {
-        "id": 223,
-        "city_id": 86,
-        "name": "Costa Salinas"
-    },
-    {
-        "id": 224,
-        "city_id": 86,
-        "name": "Santa Librada"
-    },
-    {
-        "id": 225,
-        "city_id": 86,
-        "name": "Naranjaty"
-    },
-    {
-        "id": 226,
-        "city_id": 86,
-        "name": "Costa Salinares"
-    },
-    {
-        "id": 227,
-        "city_id": 86,
-        "name": "Aratirí"
-    },
-    {
-        "id": 228,
-        "city_id": 86,
-        "name": "Puerta del Sol"
-    },
-    {
-        "id": 229,
-        "city_id": 86,
-        "name": "Roberto L. Petit"
-    },
-    {
-        "id": 230,
-        "city_id": 86,
-        "name": "Casco Urbano"
-    },
-    {
-        "id": 231,
-        "city_id": 86,
-        "name": "Candelaria"
-    },
-    {
-        "id": 232,
-        "city_id": 86,
-        "name": "San Roque"
-    },
-    {
-        "id": 233,
-        "city_id": 86,
-        "name": "Villa Militar"
-    },
-    {
-        "id": 234,
-        "city_id": 86,
-        "name": "Laurelty"
-    },
-    {
-        "id": 235,
-        "city_id": 86,
-        "name": "Campos Verdes"
-    },
-    {
-        "id": 236,
-        "city_id": 86,
-        "name": "Aldana Cañada"
-    },
-    {
-        "id": 237,
-        "city_id": 86,
-        "name": "Toledo Cañada"
-    },
-    {
-        "id": 238,
-        "city_id": 86,
-        "name": "Rojas Cañada"
-    },
-    {
-        "id": 239,
-        "city_id": 86,
-        "name": "Santa Rosa de Lima"
-    },
-    {
-        "id": 240,
-        "city_id": 86,
-        "name": "Caacupemí"
-    },
-    {
-        "id": 241,
-        "city_id": 86,
-        "name": "San Lorenzo"
-    },
-    {
-        "id": 242,
-        "city_id": 86,
-        "name": "Loma Barrero"
-    },
-    {
-        "id": 243,
-        "city_id": 86,
-        "name": "Yataity"
-    },
-    {
-        "id": 244,
-        "city_id": 86,
-        "name": "San Miguel"
-    },
-    {
-        "id": 245,
-        "city_id": 86,
-        "name": "Santo Domingo"
-    },
-    {
-        "id": 246,
-        "city_id": 86,
-        "name": "San Jorge"
-    },
-    {
-        "id": 247,
-        "city_id": 86,
-        "name": "Loma Clavel"
-    },
-    {
-        "id": 248,
-        "city_id": 86,
-        "name": "Torremolinos"
-    },
-    {
-        "id": 249,
-        "city_id": 86,
-        "name": "Cerrito"
-    },
-    {
-        "id": 250,
-        "city_id": 86,
-        "name": "Santísima Cruz"
-    },
-    {
-        "id": 251,
-        "city_id": 86,
-        "name": "Santa Rita"
-    },
-    {
-        "id": 252,
-        "city_id": 86,
-        "name": "Virgen del Pilar"
-    },
-    {
-        "id": 253,
-        "city_id": 86,
-        "name": "Retiro"
-    },
-    {
-        "id": 254,
-        "city_id": 86,
-        "name": "Posta Ybycuá"
-    },
-    {
-        "id": 255,
-        "city_id": 86,
-        "name": "Kennedy"
-    },
-    {
-        "id": 256,
-        "city_id": 86,
-        "name": "Ybyraró"
-    },
-    {
-        "id": 257,
-        "city_id": 86,
-        "name": "Urugua'y"
-    },
-    {
-        "id": 258,
-        "city_id": 86,
-        "name": "San Wenceslao"
-    },
-    {
-        "id": 259,
-        "city_id": 96,
-        "name": "Villa Anita"
-    },
-    {
-        "id": 260,
-        "city_id": 96,
-        "name": "Mbokajaty"
-    },
-    {
-        "id": 261,
-        "city_id": 96,
-        "name": "Salinas"
-    },
-    {
-        "id": 262,
-        "city_id": 96,
-        "name": "Centro"
-    },
-    {
-        "id": 263,
-        "city_id": 96,
-        "name": "Vista Alegre"
-    },
-    {
-        "id": 264,
-        "city_id": 96,
-        "name": "3 de mayo"
-    },
-    {
-        "id": 265,
-        "city_id": 96,
-        "name": "Pa'i Ñu"
-    },
-    {
-        "id": 266,
-        "city_id": 96,
-        "name": "Rincón"
-    },
-    {
-        "id": 267,
-        "city_id": 96,
-        "name": "Los Naranjos"
-    },
-    {
-        "id": 268,
-        "city_id": 96,
-        "name": "Caaguazú"
-    },
-    {
-        "id": 269,
-        "city_id": 96,
-        "name": "Cañadita"
-    },
-    {
-        "id": 270,
-        "city_id": 96,
-        "name": "San Carlos"
-    },
-    {
-        "id": 271,
-        "city_id": 96,
-        "name": "San Miguel"
-    },
-    {
-        "id": 272,
-        "city_id": 96,
-        "name": "Cerrito"
-    },
-    {
-        "id": 273,
-        "city_id": 93,
-        "name": "Isla San Francisco"
-    },
-    {
-        "id": 274,
-        "city_id": 93,
-        "name": "Piquete Cue"
-    },
-    {
-        "id": 275,
-        "city_id": 93,
-        "name": "El Peñón"
-    },
-    {
-        "id": 276,
-        "city_id": 93,
-        "name": "Rincón del Peñón Oeste"
-    },
-    {
-        "id": 277,
-        "city_id": 93,
-        "name": "Rincón del Peñón Este"
-    },
-    {
-        "id": 278,
-        "city_id": 93,
-        "name": "Santa Lucía"
-    },
-    {
-        "id": 279,
-        "city_id": 93,
-        "name": "Costa Azul"
-    },
-    {
-        "id": 280,
-        "city_id": 93,
-        "name": "San Marcos"
-    },
-    {
-        "id": 281,
-        "city_id": 93,
-        "name": "Pilar del Norte"
-    },
-    {
-        "id": 282,
-        "city_id": 93,
-        "name": "Centro"
-    },
-    {
-        "id": 283,
-        "city_id": 93,
-        "name": "Paso Correo"
-    },
-    {
-        "id": 284,
-        "city_id": 93,
-        "name": "Salado"
-    },
-    {
-        "id": 285,
-        "city_id": 93,
-        "name": "Montaña Alta"
-    },
-    {
-        "id": 286,
-        "city_id": 93,
-        "name": "Mbayué"
-    },
-    {
-        "id": 287,
-        "city_id": 93,
-        "name": "Aguapey"
-    },
-    {
-        "id": 288,
-        "city_id": 93,
-        "name": "Isla Aranda"
-    },
-    {
-        "id": 289,
-        "city_id": 93,
-        "name": "Juan de Salazar"
-    },
-    {
-        "id": 290,
-        "city_id": 93,
-        "name": "Isla Aveiro"
-    },
-    {
-        "id": 291,
-        "city_id": 6,
-        "name": "Acaray"
-    },
-    {
-        "id": 292,
-        "city_id": 6,
-        "name": "Jardín del Este"
-    },
-    {
-        "id": 293,
-        "city_id": 6,
-        "name": "San Juan"
-    },
-    {
-        "id": 294,
-        "city_id": 6,
-        "name": "Don Bosco"
-    },
-    {
-        "id": 295,
-        "city_id": 6,
-        "name": "Carolina"
-    },
-    {
-        "id": 296,
-        "city_id": 6,
-        "name": "La Blanca"
-    },
-    {
-        "id": 297,
-        "city_id": 6,
-        "name": "Che La Reina"
-    },
-    {
-        "id": 298,
-        "city_id": 6,
-        "name": "Pablo Rojas"
-    },
-    {
-        "id": 299,
-        "city_id": 6,
-        "name": "San Blas"
-    },
-    {
-        "id": 300,
-        "city_id": 6,
-        "name": "Microcentro"
-    },
-    {
-        "id": 301,
-        "city_id": 6,
-        "name": "Juan Emilio O'Leary"
-    },
-    {
-        "id": 302,
-        "city_id": 6,
-        "name": "Área 2"
-    },
-    {
-        "id": 303,
-        "city_id": 6,
-        "name": "Remansito"
-    },
-    {
-        "id": 304,
-        "city_id": 6,
-        "name": "Bernardino Caballero"
-    },
-    {
-        "id": 305,
-        "city_id": 6,
-        "name": "Área 3"
-    },
-    {
-        "id": 306,
-        "city_id": 6,
-        "name": "Área 4"
-    },
-    {
-        "id": 307,
-        "city_id": 6,
-        "name": "Boquerón"
-    },
-    {
-        "id": 308,
-        "city_id": 6,
-        "name": "Área 1"
-    },
-    {
-        "id": 309,
-        "city_id": 6,
-        "name": "Área 8"
-    },
-    {
-        "id": 310,
-        "city_id": 6,
-        "name": "San Lucas"
-    },
-    {
-        "id": 311,
-        "city_id": 6,
-        "name": "Santa Ana"
-    },
-    {
-        "id": 312,
-        "city_id": 6,
-        "name": "23 de octubre"
-    },
-    {
-        "id": 313,
-        "city_id": 6,
-        "name": "San Alfredo"
-    },
-    {
-        "id": 314,
-        "city_id": 6,
-        "name": "San José"
-    },
-    {
-        "id": 315,
-        "city_id": 6,
-        "name": "San Isidro"
-    },
-    {
-        "id": 316,
-        "city_id": 6,
-        "name": "Villa Fanny"
-    },
-    {
-        "id": 317,
-        "city_id": 6,
-        "name": "Ciudad Nueva"
-    },
-    {
-        "id": 318,
-        "city_id": 6,
-        "name": "Jesuitas"
-    },
-    {
-        "id": 319,
-        "city_id": 6,
-        "name": "José Félix Bogado"
-    },
-    {
-        "id": 320,
-        "city_id": 6,
-        "name": "Monday"
-    },
-    {
-        "id": 321,
-        "city_id": 10,
-        "name": "Paraná Country Club"
-    },
-    {
-        "id": 322,
-        "city_id": 10,
-        "name": "Itaipú"
-    },
-    {
-        "id": 323,
-        "city_id": 10,
-        "name": "San Francisco"
-    },
-    {
-        "id": 324,
-        "city_id": 10,
-        "name": "San Miguel"
-    },
-    {
-        "id": 325,
-        "city_id": 10,
-        "name": "Caacupemí"
-    },
-    {
-        "id": 326,
-        "city_id": 10,
-        "name": "Aurora"
-    },
-    {
-        "id": 327,
-        "city_id": 10,
-        "name": "San Lorenzo"
-    },
-    {
-        "id": 328,
-        "city_id": 10,
-        "name": "Bella Vista"
-    },
-    {
-        "id": 329,
-        "city_id": 10,
-        "name": "San Pablo"
-    },
-    {
-        "id": 330,
-        "city_id": 10,
-        "name": "Santo Domingo"
-    },
-    {
-        "id": 331,
-        "city_id": 10,
-        "name": "Área 6"
-    },
-    {
-        "id": 332,
-        "city_id": 10,
-        "name": "San Antonio"
-    },
-    {
-        "id": 333,
-        "city_id": 10,
-        "name": "Ntra. Sra. de la Asunción"
-    },
-    {
-        "id": 334,
-        "city_id": 10,
-        "name": "Fátima"
-    },
-    {
-        "id": 335,
-        "city_id": 10,
-        "name": "San Carlos"
-    },
-    {
-        "id": 336,
-        "city_id": 10,
-        "name": "San Ramón"
-    },
-    {
-        "id": 337,
-        "city_id": 10,
-        "name": "Niño Jesús"
-    },
-    {
-        "id": 338,
-        "city_id": 10,
-        "name": "San José"
-    },
-    {
-        "id": 339,
-        "city_id": 10,
-        "name": "Mariscal López"
-    },
-    {
-        "id": 340,
-        "city_id": 10,
-        "name": "Nueva Esperanza"
-    },
-    {
-        "id": 341,
-        "city_id": 10,
-        "name": "María Magdalena"
-    },
-    {
-        "id": 342,
-        "city_id": 10,
-        "name": "Villa Deportiva"
-    },
-    {
-        "id": 343,
-        "city_id": 10,
-        "name": "Trigal 3"
-    },
-    {
-        "id": 344,
-        "city_id": 10,
-        "name": "Tatí Yupí"
-    },
-    {
-        "id": 345,
-        "city_id": 10,
-        "name": "Santa Elena"
-    },
-    {
-        "id": 346,
-        "city_id": 10,
-        "name": "Santa Rosa"
-    },
-    {
-        "id": 347,
-        "city_id": 10,
-        "name": "Tacurú Pucú"
-    },
-    {
-        "id": 348,
-        "city_id": 10,
-        "name": "Orlando Kue"
-    },
-    {
-        "id": 349,
-        "city_id": 10,
-        "name": "Mandu'ará"
-    },
-    {
-        "id": 350,
-        "city_id": 10,
-        "name": "San Francisco"
-    },
-    {
-        "id": 351,
-        "city_id": 10,
-        "name": "Félix de Azara"
-    },
-    {
-        "id": 352,
-        "city_id": 10,
-        "name": "San Miguel"
-    },
-    {
-        "id": 353,
-        "city_id": 10,
-        "name": "San Roque"
-    },
-    {
-        "id": 354,
-        "city_id": 10,
-        "name": "Paso Itá"
-    },
-    {
-        "id": 355,
-        "city_id": 10,
-        "name": "Colonia Acaray"
-    },
-    {
-        "id": 356,
-        "city_id": 10,
-        "name": "Santa Mónica"
-    },
-    {
-        "id": 357,
-        "city_id": 10,
-        "name": "Bella Vista del Aguaraymi"
-    },
-    {
-        "id": 358,
-        "city_id": 10,
-        "name": "Colonia Toryvete"
-    },
-    {
-        "id": 359,
-        "city_id": 10,
-        "name": "Colonia Laura"
-    },
-    {
-        "id": 360,
-        "city_id": 10,
-        "name": "Independiente"
-    },
-    {
-        "id": 361,
-        "city_id": 10,
-        "name": "Acaraymí"
-    },
-    {
-        "id": 362,
-        "city_id": 10,
-        "name": "Maracamoa"
-    },
-    {
-        "id": 363,
-        "city_id": 10,
-        "name": "Nueva Fortuna"
-    },
-    {
-        "id": 364,
-        "city_id": 10,
-        "name": "Colonia La Fortuna"
-    },
-    {
-        "id": 365,
-        "city_id": 10,
-        "name": "La Fortuna Unida"
-    },
-    {
-        "id": 366,
-        "city_id": 10,
-        "name": "Colonia Nueva Esperanza"
-    },
-    {
-        "id": 367,
-        "city_id": 163,
-        "name": "Chaipé"
-    },
-    {
-        "id": 368,
-        "city_id": 163,
-        "name": "San Pedro"
-    },
-    {
-        "id": 369,
-        "city_id": 163,
-        "name": "Curupayty"
-    },
-    {
-        "id": 370,
-        "city_id": 163,
-        "name": "San Antonio"
-    },
-    {
-        "id": 371,
-        "city_id": 163,
-        "name": "Ka'aguy Rory"
-    },
-    {
-        "id": 372,
-        "city_id": 163,
-        "name": "Quiteria"
-    },
-    {
-        "id": 373,
-        "city_id": 163,
-        "name": "Nueva Esperanza"
-    },
-    {
-        "id": 374,
-        "city_id": 163,
-        "name": "María Auxiliadora"
-    },
-    {
-        "id": 375,
-        "city_id": 163,
-        "name": "Kennedy"
-    },
-    {
-        "id": 376,
-        "city_id": 163,
-        "name": "Mbói Ka'e"
-    },
-    {
-        "id": 377,
-        "city_id": 163,
-        "name": "Santa Rosa"
-    },
-    {
-        "id": 378,
-        "city_id": 163,
-        "name": "San Blas"
-    },
-    {
-        "id": 379,
-        "city_id": 163,
-        "name": "Padre Bolik"
-    },
-    {
-        "id": 380,
-        "city_id": 163,
-        "name": "Bernardino Caballero"
-    },
-    {
-        "id": 381,
-        "city_id": 163,
-        "name": "La Paz"
-    },
-    {
-        "id": 382,
-        "city_id": 163,
-        "name": "Villa Cándida"
-    },
-    {
-        "id": 383,
-        "city_id": 163,
-        "name": "Boquerón"
-    },
-    {
-        "id": 384,
-        "city_id": 163,
-        "name": "Centro"
-    },
-    {
-        "id": 385,
-        "city_id": 163,
-        "name": "Carlos Antonio López"
-    },
-    {
-        "id": 386,
-        "city_id": 163,
-        "name": "Inmaculada Concepción"
-    },
-    {
-        "id": 387,
-        "city_id": 163,
-        "name": "Zona Alta"
-    },
-    {
-        "id": 388,
-        "city_id": 163,
-        "name": "Juan León Mallorquín"
-    },
-    {
-        "id": 389,
-        "city_id": 163,
-        "name": "Catedral"
-    },
-    {
-        "id": 390,
-        "city_id": 163,
-        "name": "La Victoria"
-    },
-    {
-        "id": 391,
-        "city_id": 163,
-        "name": "Poti'y"
-    },
-    {
-        "id": 392,
-        "city_id": 163,
-        "name": "Obrero"
-    },
-    {
-        "id": 393,
-        "city_id": 163,
-        "name": "Ciudad Nueva"
-    },
-    {
-        "id": 394,
-        "city_id": 163,
-        "name": "San Roque González"
-    },
-    {
-        "id": 395,
-        "city_id": 163,
-        "name": "Buena Vista"
-    },
-    {
-        "id": 396,
-        "city_id": 163,
-        "name": "Pacu Kua"
-    },
-    {
-        "id": 397,
-        "city_id": 163,
-        "name": "Sagrada Familia"
-    },
-    {
-        "id": 398,
-        "city_id": 163,
-        "name": "Fátima"
-    },
-    {
-        "id": 399,
-        "city_id": 163,
-        "name": "San Isidro"
-    },
-    {
-        "id": 400,
-        "city_id": 163,
-        "name": "Santa María Santillán"
-    },
-    {
-        "id": 401,
-        "city_id": 163,
-        "name": "Itá Angu'a"
-    },
-    {
-        "id": 402,
-        "city_id": 163,
-        "name": "Nueva Ucrania"
-    },
-    {
-        "id": 403,
-        "city_id": 163,
-        "name": "4 Potrero"
-    },
-    {
-        "id": 404,
-        "city_id": 163,
-        "name": "Cerrito"
-    },
-    {
-        "id": 405,
-        "city_id": 163,
-        "name": "Santa Elena"
-    },
-    {
-        "id": 406,
-        "city_id": 163,
-        "name": "San José Obrero"
-    },
-    {
-        "id": 407,
-        "city_id": 163,
-        "name": "Urú Sapucái"
-    },
-    {
-        "id": 408,
-        "city_id": 163,
-        "name": "San Isidro Sapucái"
-    },
-    {
-        "id": 409,
-        "city_id": 163,
-        "name": "San Luis"
-    },
-    {
-        "id": 410,
-        "city_id": 163,
-        "name": "Santo Domingo"
-    },
-    {
-        "id": 411,
-        "city_id": 163,
-        "name": "Itá Paso"
-    },
-    {
-        "id": 412,
-        "city_id": 163,
-        "name": "El Paraíso"
-    },
-    {
-        "id": 413,
-        "city_id": 163,
-        "name": "Santa Cruz"
-    },
-    {
-        "id": 414,
-        "city_id": 163,
-        "name": "Los Arrabales"
-    },
-    {
-        "id": 415,
-        "city_id": 163,
-        "name": "8 de diciembre"
-    },
-    {
-        "id": 416,
-        "city_id": 163,
-        "name": "San Rafael"
-    },
-    {
-        "id": 417,
-        "city_id": 152,
-        "name": "Tuyutimí"
-    },
-    {
-        "id": 418,
-        "city_id": 152,
-        "name": "Lomas Valentinas"
-    },
-    {
-        "id": 419,
-        "city_id": 152,
-        "name": "Urbano"
-    },
-    {
-        "id": 420,
-        "city_id": 152,
-        "name": "Estación"
-    },
-    {
-        "id": 421,
-        "city_id": 152,
-        "name": "Santa Librada"
-    },
-    {
-        "id": 422,
-        "city_id": 152,
-        "name": "Cristo Rey"
-    },
-    {
-        "id": 423,
-        "city_id": 152,
-        "name": "Centro"
-    },
-    {
-        "id": 424,
-        "city_id": 152,
-        "name": "Salesiano"
-    },
-    {
-        "id": 425,
-        "city_id": 152,
-        "name": "Santa Lucía"
-    },
-    {
-        "id": 426,
-        "city_id": 152,
-        "name": "Curuzú Francisco"
-    },
-    {
-        "id": 427,
-        "city_id": 152,
-        "name": "San Blas"
-    },
-    {
-        "id": 428,
-        "city_id": 152,
-        "name": "Yvyrá Rovi"
-    },
-    {
-        "id": 429,
-        "city_id": 152,
-        "name": "San Miguel"
-    },
-    {
-        "id": 430,
-        "city_id": 152,
-        "name": "Yvaroty"
-    },
-    {
-        "id": 431,
-        "city_id": 152,
-        "name": "Caroveni"
-    },
-    {
-        "id": 432,
-        "city_id": 152,
-        "name": "Costa Espinillo"
-    },
-    {
-        "id": 433,
-        "city_id": 152,
-        "name": "Potrero Báez"
-    },
-    {
-        "id": 434,
-        "city_id": 152,
-        "name": "Potrero Isla"
-    },
-    {
-        "id": 435,
-        "city_id": 152,
-        "name": "Tuyutí Guazu"
-    },
-    {
-        "id": 436,
-        "city_id": 152,
-        "name": "Rosado"
-    },
-    {
-        "id": 437,
-        "city_id": 152,
-        "name": "Loma San Francisco"
-    },
-    {
-        "id": 438,
-        "city_id": 152,
-        "name": "Cañada San Juan"
-    },
-    {
-        "id": 439,
-        "city_id": 152,
-        "name": "Lemos"
-    },
-    {
-        "id": 440,
-        "city_id": 152,
-        "name": "Itá Yvú"
-    },
-    {
-        "id": 441,
-        "city_id": 152,
-        "name": "Punta Kupé"
-    },
-    {
-        "id": 442,
-        "city_id": 152,
-        "name": "14 de mayo"
-    },
-    {
-        "id": 443,
-        "city_id": 152,
-        "name": "Ytororó"
-    },
-    {
-        "id": 444,
-        "city_id": 152,
-        "name": "Doña Juana"
-    },
-    {
-        "id": 445,
-        "city_id": 152,
-        "name": "Santa Rosa"
-    },
-    {
-        "id": 446,
-        "city_id": 152,
-        "name": "Cañada Tapé Ka'aguy"
-    },
-    {
-        "id": 447,
-        "city_id": 152,
-        "name": "Cañadamí"
-    },
-    {
-        "id": 448,
-        "city_id": 152,
-        "name": "Potrero San Francisco"
-    },
-    {
-        "id": 449,
-        "city_id": 152,
-        "name": "Rincón"
-    },
-    {
-        "id": 450,
-        "city_id": 152,
-        "name": "Potrerito"
-    },
-    {
-        "id": 451,
-        "city_id": 152,
-        "name": "Mbopi Kua"
-    },
-    {
-        "id": 452,
-        "city_id": 152,
-        "name": "Pisadera"
-    }
+  {
+    "id": 1,
+    "city_id": 1,
+    "code": "0000026",
+    "name": "Banco San Miguel",
+    "area": "urban"
+  },
+  {
+    "id": 2,
+    "city_id": 1,
+    "code": "0000022",
+    "name": "Bañado Cará Cará",
+    "area": "urban"
+  },
+  {
+    "id": 3,
+    "city_id": 1,
+    "code": "0000010",
+    "name": "Obrero",
+    "area": "urban"
+  },
+  {
+    "id": 4,
+    "city_id": 1,
+    "code": "0000054",
+    "name": "Bella Vista",
+    "area": "urban"
+  },
+  {
+    "id": 5,
+    "city_id": 1,
+    "code": "0000067",
+    "name": "Botánico",
+    "area": "urban"
+  },
+  {
+    "id": 6,
+    "city_id": 1,
+    "code": "0000056",
+    "name": "Cañada del Ybyray",
+    "area": "urban"
+  },
+  {
+    "id": 7,
+    "city_id": 1,
+    "code": "0000020",
+    "name": "Ciudad Nueva",
+    "area": "urban"
+  },
+  {
+    "id": 8,
+    "city_id": 1,
+    "code": "0000003",
+    "name": "Dr. Francia",
+    "area": "urban"
+  },
+  {
+    "id": 9,
+    "city_id": 1,
+    "code": "0000005",
+    "name": "La Encarnación",
+    "area": "urban"
+  },
+  {
+    "id": 10,
+    "city_id": 1,
+    "code": "0000019",
+    "name": "General Caballero",
+    "area": "urban"
+  },
+  {
+    "id": 11,
+    "city_id": 1,
+    "code": "0000009",
+    "name": "General Díaz",
+    "area": "urban"
+  },
+  {
+    "id": 12,
+    "city_id": 1,
+    "code": "0000046",
+    "name": "Luis Alberto de Herrera",
+    "area": "urban"
+  },
+  {
+    "id": 13,
+    "city_id": 1,
+    "code": "0000036",
+    "name": "Hipódromo",
+    "area": "urban"
+  },
+  {
+    "id": 14,
+    "city_id": 1,
+    "code": "0000030",
+    "name": "Itá Enramada",
+    "area": "urban"
+  },
+  {
+    "id": 15,
+    "city_id": 1,
+    "code": "0000004",
+    "name": "Itá Pytã Punta",
+    "area": "urban"
+  },
+  {
+    "id": 16,
+    "city_id": 1,
+    "code": "0000023",
+    "name": "Jara",
+    "area": "urban"
+  },
+  {
+    "id": 17,
+    "city_id": 1,
+    "code": "0000007",
+    "name": "Jukyty",
+    "area": "urban"
+  },
+  {
+    "id": 18,
+    "city_id": 1,
+    "code": "0000033",
+    "name": "Carlos A. López",
+    "area": "urban"
+  },
+  {
+    "id": 19,
+    "city_id": 1,
+    "code": "0000008",
+    "name": "La Catedral",
+    "area": "urban"
+  },
+  {
+    "id": 20,
+    "city_id": 1,
+    "code": "0000059",
+    "name": "Las Lomas",
+    "area": "urban"
+  },
+  {
+    "id": 21,
+    "city_id": 1,
+    "code": "0000065",
+    "name": "Loma Pytá",
+    "area": "urban"
+  },
+  {
+    "id": 22,
+    "city_id": 1,
+    "code": "0000039",
+    "name": "Los Laureles",
+    "area": "urban"
+  },
+  {
+    "id": 23,
+    "city_id": 1,
+    "code": "0000061",
+    "name": "Madame Lynch",
+    "area": "urban"
+  },
+  {
+    "id": 24,
+    "city_id": 1,
+    "code": "0000058",
+    "name": "Manorá",
+    "area": "urban"
+  },
+  {
+    "id": 25,
+    "city_id": 1,
+    "code": "0000043",
+    "name": "Mariscal Estigarribia",
+    "area": "urban"
+  },
+  {
+    "id": 26,
+    "city_id": 1,
+    "code": "0000024",
+    "name": "Mariscal López",
+    "area": "urban"
+  },
+  {
+    "id": 27,
+    "city_id": 1,
+    "code": "0000063",
+    "name": "Mbocayaty",
+    "area": "urban"
+  },
+  {
+    "id": 28,
+    "city_id": 1,
+    "code": "0000018",
+    "name": "Mburicaó",
+    "area": "urban"
+  },
+  {
+    "id": 29,
+    "city_id": 1,
+    "code": "0000060",
+    "name": "Mburucuyá",
+    "area": "urban"
+  },
+  {
+    "id": 30,
+    "city_id": 1,
+    "code": "0000021",
+    "name": "Las Mercedes",
+    "area": "urban"
+  },
+  {
+    "id": 31,
+    "city_id": 1,
+    "code": "0000034",
+    "name": "Nazareth",
+    "area": "urban"
+  },
+  {
+    "id": 32,
+    "city_id": 1,
+    "code": "0000064",
+    "name": "Ñu Guazú",
+    "area": "urban"
+  },
+  {
+    "id": 33,
+    "city_id": 1,
+    "code": "0000014",
+    "name": "Pettirossi",
+    "area": "urban"
+  },
+  {
+    "id": 34,
+    "city_id": 1,
+    "code": "0000016",
+    "name": "Pinozá",
+    "area": "urban"
+  },
+  {
+    "id": 35,
+    "city_id": 1,
+    "code": "0000011",
+    "name": "Roberto L. Pettit",
+    "area": "urban"
+  },
+  {
+    "id": 36,
+    "city_id": 1,
+    "code": "0000041",
+    "name": "Recoleta",
+    "area": "urban"
+  },
+  {
+    "id": 37,
+    "city_id": 1,
+    "code": "0000028",
+    "name": "Republicano",
+    "area": "urban"
+  },
+  {
+    "id": 38,
+    "city_id": 1,
+    "code": "0000012",
+    "name": "Ricardo Brugada",
+    "area": "urban"
+  },
+  {
+    "id": 39,
+    "city_id": 1,
+    "code": "0000001",
+    "name": "Sajonia",
+    "area": "urban"
+  },
+  {
+    "id": 40,
+    "city_id": 1,
+    "code": "0000062",
+    "name": "Salvador del Mundo",
+    "area": "urban"
+  },
+  {
+    "id": 41,
+    "city_id": 1,
+    "code": "0000002",
+    "name": "San Antonio",
+    "area": "urban"
+  },
+  {
+    "id": 42,
+    "city_id": 1,
+    "code": "0000066",
+    "name": "San Blas",
+    "area": "urban"
+  },
+  {
+    "id": 43,
+    "city_id": 1,
+    "code": "0000027",
+    "name": "San Cayetano",
+    "area": "urban"
+  },
+  {
+    "id": 44,
+    "city_id": 1,
+    "code": "0000044",
+    "name": "San Cristóbal",
+    "area": "urban"
+  },
+  {
+    "id": 45,
+    "city_id": 1,
+    "code": "0000049",
+    "name": "San Jorge",
+    "area": "urban"
+  },
+  {
+    "id": 46,
+    "city_id": 1,
+    "code": "0000032",
+    "name": "San Juan",
+    "area": "urban"
+  },
+  {
+    "id": 47,
+    "city_id": 1,
+    "code": "0000037",
+    "name": "San Pablo",
+    "area": "urban"
+  },
+  {
+    "id": 48,
+    "city_id": 1,
+    "code": "0000013",
+    "name": "San Roque",
+    "area": "urban"
+  },
+  {
+    "id": 49,
+    "city_id": 1,
+    "code": "0000015",
+    "name": "San Vicente",
+    "area": "urban"
+  },
+  {
+    "id": 50,
+    "city_id": 1,
+    "code": "0000029",
+    "name": "Santa Ana",
+    "area": "urban"
+  },
+  {
+    "id": 51,
+    "city_id": 1,
+    "code": "0000031",
+    "name": "Santa Librada",
+    "area": "urban"
+  },
+  {
+    "id": 52,
+    "city_id": 1,
+    "code": "0000047",
+    "name": "Santa María",
+    "area": "urban"
+  },
+  {
+    "id": 53,
+    "city_id": 1,
+    "code": "0000052",
+    "name": "Santa Rosa",
+    "area": "urban"
+  },
+  {
+    "id": 54,
+    "city_id": 1,
+    "code": "0000057",
+    "name": "Santísima Trinidad",
+    "area": "urban"
+  },
+  {
+    "id": 55,
+    "city_id": 1,
+    "code": "0000055",
+    "name": "Santo Domingo",
+    "area": "urban"
+  },
+  {
+    "id": 56,
+    "city_id": 1,
+    "code": "0000050",
+    "name": "Tablada Nueva",
+    "area": "urban"
+  },
+  {
+    "id": 57,
+    "city_id": 1,
+    "code": "0000006",
+    "name": "Tacumbú",
+    "area": "urban"
+  },
+  {
+    "id": 58,
+    "city_id": 1,
+    "code": "0000040",
+    "name": "Tembetary",
+    "area": "urban"
+  },
+  {
+    "id": 59,
+    "city_id": 1,
+    "code": "0000035",
+    "name": "Terminal",
+    "area": "urban"
+  },
+  {
+    "id": 60,
+    "city_id": 1,
+    "code": "0000038",
+    "name": "Villa Aurelia",
+    "area": "urban"
+  },
+  {
+    "id": 61,
+    "city_id": 1,
+    "code": "0000042",
+    "name": "Villa Morra",
+    "area": "urban"
+  },
+  {
+    "id": 62,
+    "city_id": 1,
+    "code": "0000051",
+    "name": "Virgen de Fátima",
+    "area": "urban"
+  },
+  {
+    "id": 63,
+    "city_id": 1,
+    "code": "0000053",
+    "name": "Virgen de la Asunción",
+    "area": "urban"
+  },
+  {
+    "id": 64,
+    "city_id": 1,
+    "code": "0000025",
+    "name": "Virgen del Huerto",
+    "area": "urban"
+  },
+  {
+    "id": 65,
+    "city_id": 1,
+    "code": "0000017",
+    "name": "Vista Alegre",
+    "area": "urban"
+  },
+  {
+    "id": 66,
+    "city_id": 1,
+    "code": "0000045",
+    "name": "Ycuá Satí",
+    "area": "urban"
+  },
+  {
+    "id": 67,
+    "city_id": 1,
+    "code": "0000048",
+    "name": "Ytay",
+    "area": "urban"
+  },
+  {
+    "id": 68,
+    "city_id": 1,
+    "code": "0000068",
+    "name": "Zeballos Cué",
+    "area": "urban"
+  },
+  {
+    "id": 69,
+    "city_id": 94,
+    "code": "1109012",
+    "name": "Campo Grande",
+    "area": "urban"
+  },
+  {
+    "id": 70,
+    "city_id": 94,
+    "code": "1109022",
+    "name": "Laurelty",
+    "area": "urban"
+  },
+  {
+    "id": 71,
+    "city_id": 94,
+    "code": "1109013",
+    "name": "Hugua de Seda",
+    "area": "urban"
+  },
+  {
+    "id": 72,
+    "city_id": 94,
+    "code": "1109021",
+    "name": "Isla Bogado",
+    "area": "urban"
+  },
+  {
+    "id": 73,
+    "city_id": 94,
+    "code": "1109020",
+    "name": "Cañada San Rafael",
+    "area": "urban"
+  },
+  {
+    "id": 74,
+    "city_id": 94,
+    "code": "1109017",
+    "name": "Costa Sosa",
+    "area": "urban"
+  },
+  {
+    "id": 75,
+    "city_id": 94,
+    "code": "1109018",
+    "name": "Ycuá Duré",
+    "area": "urban"
+  },
+  {
+    "id": 76,
+    "city_id": 94,
+    "code": "1109019",
+    "name": "Maka'i",
+    "area": "urban"
+  },
+  {
+    "id": 77,
+    "city_id": 94,
+    "code": "1109016",
+    "name": "Yaguareté Corá",
+    "area": "urban"
+  },
+  {
+    "id": 78,
+    "city_id": 94,
+    "code": "1109015",
+    "name": "Maramburé",
+    "area": "urban"
+  },
+  {
+    "id": 79,
+    "city_id": 94,
+    "code": "1109008",
+    "name": "Primer Barrio",
+    "area": "urban"
+  },
+  {
+    "id": 80,
+    "city_id": 94,
+    "code": "1109009",
+    "name": "Segundo Barrio",
+    "area": "urban"
+  },
+  {
+    "id": 81,
+    "city_id": 94,
+    "code": "1109014",
+    "name": "Tercer Barrio",
+    "area": "urban"
+  },
+  {
+    "id": 82,
+    "city_id": 94,
+    "code": "1109011",
+    "name": "Cuarto Barrio",
+    "area": "urban"
+  },
+  {
+    "id": 83,
+    "city_id": 94,
+    "code": "1109002",
+    "name": "Zárate Isla",
+    "area": "urban"
+  },
+  {
+    "id": 84,
+    "city_id": 94,
+    "code": "1109007",
+    "name": "Loma Merlo",
+    "area": "urban"
+  },
+  {
+    "id": 85,
+    "city_id": 94,
+    "code": "1109003",
+    "name": "Ykuá Karanda'y",
+    "area": "urban"
+  },
+  {
+    "id": 86,
+    "city_id": 94,
+    "code": "1109006",
+    "name": "Yka'a",
+    "area": "urban"
+  },
+  {
+    "id": 87,
+    "city_id": 94,
+    "code": "1109004",
+    "name": "Mora Kue",
+    "area": "urban"
+  },
+  {
+    "id": 88,
+    "city_id": 94,
+    "code": "1109005",
+    "name": "Cañada Garay",
+    "area": "urban"
+  },
+  {
+    "id": 89,
+    "city_id": 94,
+    "code": "1109027",
+    "name": "Yukyry",
+    "area": "urban"
+  },
+  {
+    "id": 90,
+    "city_id": 94,
+    "code": "1109026",
+    "name": "Itá Angu'a",
+    "area": "urban"
+  },
+  {
+    "id": 91,
+    "city_id": 94,
+    "code": "1109025",
+    "name": "Marin Ka'aguy",
+    "area": "urban"
+  },
+  {
+    "id": 92,
+    "city_id": 94,
+    "code": "1109024",
+    "name": "Tarumandy",
+    "area": "urban"
+  },
+  {
+    "id": 93,
+    "city_id": 94,
+    "code": null,
+    "name": "Itapuamí I",
+    "area": null
+  },
+  {
+    "id": 94,
+    "city_id": 94,
+    "code": null,
+    "name": "Itapuamí II",
+    "area": null
+  },
+  {
+    "id": 95,
+    "city_id": 94,
+    "code": null,
+    "name": "Tarumandy del Río Salado",
+    "area": null
+  },
+  {
+    "id": 96,
+    "city_id": 94,
+    "code": "1109028",
+    "name": "Nueva Asunción",
+    "area": "urban"
+  },
+  {
+    "id": 125,
+    "city_id": 92,
+    "code": "1107001",
+    "name": "Palomar",
+    "area": "urban"
+  },
+  {
+    "id": 126,
+    "city_id": 92,
+    "code": "1107002",
+    "name": "San Rafael",
+    "area": "urban"
+  },
+  {
+    "id": 127,
+    "city_id": 92,
+    "code": "1107003",
+    "name": "Santo Domingo",
+    "area": "urban"
+  },
+  {
+    "id": 128,
+    "city_id": 92,
+    "code": "1107004",
+    "name": "Panambireta",
+    "area": "urban"
+  },
+  {
+    "id": 129,
+    "city_id": 92,
+    "code": "1107005",
+    "name": "Pilar",
+    "area": "urban"
+  },
+  {
+    "id": 130,
+    "city_id": 92,
+    "code": "1107012",
+    "name": "La Victoria",
+    "area": "urban"
+  },
+  {
+    "id": 131,
+    "city_id": 92,
+    "code": "1107011",
+    "name": "Santa Lucía",
+    "area": "urban"
+  },
+  {
+    "id": 132,
+    "city_id": 92,
+    "code": "1107010",
+    "name": "Santa Luisa",
+    "area": "urban"
+  },
+  {
+    "id": 133,
+    "city_id": 92,
+    "code": "1107009",
+    "name": "Valle Ybate",
+    "area": "urban"
+  },
+  {
+    "id": 134,
+    "city_id": 92,
+    "code": "1107008",
+    "name": "Mariscal López",
+    "area": "urban"
+  },
+  {
+    "id": 135,
+    "city_id": 92,
+    "code": "1107006",
+    "name": "Felicidad",
+    "area": "urban"
+  },
+  {
+    "id": 136,
+    "city_id": 92,
+    "code": "1107018",
+    "name": "Cuatro Mojones",
+    "area": "urban"
+  },
+  {
+    "id": 137,
+    "city_id": 92,
+    "code": "1107025",
+    "name": "Santa Rosa I",
+    "area": "urban"
+  },
+  {
+    "id": 138,
+    "city_id": 92,
+    "code": "1107017",
+    "name": "Valle Apu'a I",
+    "area": "urban"
+  },
+  {
+    "id": 139,
+    "city_id": 92,
+    "code": "1107028",
+    "name": "Valle Apu'a II",
+    "area": "urban"
+  },
+  {
+    "id": 140,
+    "city_id": 92,
+    "code": "1107016",
+    "name": "Villa Cerro Corá",
+    "area": "urban"
+  },
+  {
+    "id": 141,
+    "city_id": 92,
+    "code": "1107015",
+    "name": "Villa Virginia",
+    "area": "urban"
+  },
+  {
+    "id": 142,
+    "city_id": 92,
+    "code": "1107014",
+    "name": "Centro Urbano",
+    "area": "urban"
+  },
+  {
+    "id": 143,
+    "city_id": 92,
+    "code": "1107007",
+    "name": "Santa Rosa II",
+    "area": "urban"
+  },
+  {
+    "id": 144,
+    "city_id": 92,
+    "code": "1107013",
+    "name": "Kennedy",
+    "area": "urban"
+  },
+  {
+    "id": 145,
+    "city_id": 92,
+    "code": "1107021",
+    "name": "Cañada San Miguel",
+    "area": "urban"
+  },
+  {
+    "id": 146,
+    "city_id": 92,
+    "code": "1107027",
+    "name": "Parques del Yacht",
+    "area": "urban"
+  },
+  {
+    "id": 147,
+    "city_id": 92,
+    "code": "1107026",
+    "name": "Mbachio I",
+    "area": "urban"
+  },
+  {
+    "id": 148,
+    "city_id": 92,
+    "code": "1107022",
+    "name": "Mbachio II",
+    "area": "urban"
+  },
+  {
+    "id": 149,
+    "city_id": 92,
+    "code": "1107019",
+    "name": "San Antonio",
+    "area": "urban"
+  },
+  {
+    "id": 150,
+    "city_id": 92,
+    "code": "1107020",
+    "name": "San Roque González de Santa Cruz",
+    "area": "urban"
+  },
+  {
+    "id": 151,
+    "city_id": 92,
+    "code": "1107024",
+    "name": "San Isidro",
+    "area": "urban"
+  },
+  {
+    "id": 152,
+    "city_id": 92,
+    "code": "1107023",
+    "name": "Puerto Pabla",
+    "area": "urban"
+  },
+  {
+    "id": 153,
+    "city_id": 95,
+    "code": "1110002",
+    "name": "Surubi'i",
+    "area": "urban"
+  },
+  {
+    "id": 154,
+    "city_id": 95,
+    "code": "1110001",
+    "name": "Universo",
+    "area": "urban"
+  },
+  {
+    "id": 155,
+    "city_id": 95,
+    "code": "1110003",
+    "name": "Arekaja",
+    "area": "urban"
+  },
+  {
+    "id": 156,
+    "city_id": 95,
+    "code": "1110004",
+    "name": "Ka'aguy Kupe",
+    "area": "urban"
+  },
+  {
+    "id": 157,
+    "city_id": 95,
+    "code": "1110018",
+    "name": "La Concordia Monseñor Bogarín",
+    "area": "urban"
+  },
+  {
+    "id": 158,
+    "city_id": 95,
+    "code": "1110005",
+    "name": "San Luis",
+    "area": "urban"
+  },
+  {
+    "id": 159,
+    "city_id": 95,
+    "code": "1110014",
+    "name": "La Asunción",
+    "area": "urban"
+  },
+  {
+    "id": 160,
+    "city_id": 95,
+    "code": "1110015",
+    "name": "San Blas",
+    "area": "urban"
+  },
+  {
+    "id": 161,
+    "city_id": 95,
+    "code": "1110009",
+    "name": "Remanso",
+    "area": "urban"
+  },
+  {
+    "id": 162,
+    "city_id": 95,
+    "code": "1110008",
+    "name": "María Auxiliadora",
+    "area": "urban"
+  },
+  {
+    "id": 163,
+    "city_id": 95,
+    "code": "1110007",
+    "name": "Central",
+    "area": "urban"
+  },
+  {
+    "id": 164,
+    "city_id": 95,
+    "code": "1110011",
+    "name": "Villa Margarita",
+    "area": "urban"
+  },
+  {
+    "id": 165,
+    "city_id": 95,
+    "code": "1110010",
+    "name": "Bañado",
+    "area": "urban"
+  },
+  {
+    "id": 166,
+    "city_id": 95,
+    "code": "1110012",
+    "name": "Rosa Mística",
+    "area": "urban"
+  },
+  {
+    "id": 167,
+    "city_id": 95,
+    "code": "1110013",
+    "name": "Defensores del Chaco",
+    "area": "urban"
+  },
+  {
+    "id": 168,
+    "city_id": 95,
+    "code": "1110016",
+    "name": "San Jorge",
+    "area": "urban"
+  },
+  {
+    "id": 169,
+    "city_id": 95,
+    "code": "1110017",
+    "name": "San Ramón",
+    "area": "urban"
+  },
+  {
+    "id": 170,
+    "city_id": 95,
+    "code": "1110020",
+    "name": "Caacupemí",
+    "area": "urban"
+  },
+  {
+    "id": 171,
+    "city_id": 99,
+    "code": "1114003",
+    "name": "San Miguel",
+    "area": "urban"
+  },
+  {
+    "id": 172,
+    "city_id": 99,
+    "code": "1114001",
+    "name": "Laurelty",
+    "area": "urban"
+  },
+  {
+    "id": 173,
+    "city_id": 99,
+    "code": "1114004",
+    "name": "Santo Rey",
+    "area": "urban"
+  },
+  {
+    "id": 174,
+    "city_id": 99,
+    "code": "1114005",
+    "name": "Virgen de los Remedios",
+    "area": "urban"
+  },
+  {
+    "id": 175,
+    "city_id": 99,
+    "code": "1114012",
+    "name": "Ñu Porá",
+    "area": "urban"
+  },
+  {
+    "id": 176,
+    "city_id": 99,
+    "code": "1114013",
+    "name": "San Ramón",
+    "area": "urban"
+  },
+  {
+    "id": 177,
+    "city_id": 99,
+    "code": "1114016",
+    "name": "Santa Lucía",
+    "area": "urban"
+  },
+  {
+    "id": 178,
+    "city_id": 99,
+    "code": "1114014",
+    "name": "Las Mercedes",
+    "area": "urban"
+  },
+  {
+    "id": 179,
+    "city_id": 99,
+    "code": "1114015",
+    "name": "San José",
+    "area": "urban"
+  },
+  {
+    "id": 180,
+    "city_id": 99,
+    "code": "1114011",
+    "name": "Santa María",
+    "area": "urban"
+  },
+  {
+    "id": 181,
+    "city_id": 99,
+    "code": "1114006",
+    "name": "Los Laureles",
+    "area": "urban"
+  },
+  {
+    "id": 182,
+    "city_id": 99,
+    "code": "1114008",
+    "name": "San Juan Calle'i",
+    "area": "urban"
+  },
+  {
+    "id": 183,
+    "city_id": 99,
+    "code": "1114007",
+    "name": "Sagrada Familia",
+    "area": "urban"
+  },
+  {
+    "id": 184,
+    "city_id": 99,
+    "code": "1114010",
+    "name": "San Francisco",
+    "area": "urban"
+  },
+  {
+    "id": 185,
+    "city_id": 99,
+    "code": "1114009",
+    "name": "San Isidro",
+    "area": "urban"
+  },
+  {
+    "id": 186,
+    "city_id": 99,
+    "code": "1114002",
+    "name": "Villa Amelia",
+    "area": "urban"
+  },
+  {
+    "id": 187,
+    "city_id": 99,
+    "code": "1114035",
+    "name": "Villa Universitaria",
+    "area": "urban"
+  },
+  {
+    "id": 188,
+    "city_id": 99,
+    "code": "1114020",
+    "name": "San Pedro",
+    "area": "urban"
+  },
+  {
+    "id": 189,
+    "city_id": 99,
+    "code": "1114021",
+    "name": "San Blas",
+    "area": "urban"
+  },
+  {
+    "id": 190,
+    "city_id": 99,
+    "code": "1114022",
+    "name": "Corazón de Jesús",
+    "area": "urban"
+  },
+  {
+    "id": 191,
+    "city_id": 99,
+    "code": "1114019",
+    "name": "Inmaculada",
+    "area": "urban"
+  },
+  {
+    "id": 192,
+    "city_id": 99,
+    "code": "1114034",
+    "name": "Barcequillo",
+    "area": "urban"
+  },
+  {
+    "id": 193,
+    "city_id": 99,
+    "code": "1114036",
+    "name": "Espíritu Santo",
+    "area": "urban"
+  },
+  {
+    "id": 194,
+    "city_id": 99,
+    "code": "1114037",
+    "name": "Villa del Agrónomo",
+    "area": "urban"
+  },
+  {
+    "id": 195,
+    "city_id": 99,
+    "code": "1114038",
+    "name": "Santo Tomás",
+    "area": "urban"
+  },
+  {
+    "id": 196,
+    "city_id": 99,
+    "code": "1114039",
+    "name": "Nuestra Señora de la Asunción",
+    "area": "urban"
+  },
+  {
+    "id": 197,
+    "city_id": 99,
+    "code": "1114017",
+    "name": "San Rafael",
+    "area": "urban"
+  },
+  {
+    "id": 198,
+    "city_id": 99,
+    "code": "1114018",
+    "name": "San Roque",
+    "area": "urban"
+  },
+  {
+    "id": 199,
+    "city_id": 99,
+    "code": "1114023",
+    "name": "San Antonio",
+    "area": "urban"
+  },
+  {
+    "id": 200,
+    "city_id": 99,
+    "code": "1114025",
+    "name": "María Auxiliadora",
+    "area": "urban"
+  },
+  {
+    "id": 201,
+    "city_id": 99,
+    "code": "1114026",
+    "name": "Virgen de Fátima",
+    "area": "urban"
+  },
+  {
+    "id": 202,
+    "city_id": 99,
+    "code": "1114033",
+    "name": "Santa Librada",
+    "area": "urban"
+  },
+  {
+    "id": 203,
+    "city_id": 99,
+    "code": "1114027",
+    "name": "San Luis",
+    "area": "urban"
+  },
+  {
+    "id": 204,
+    "city_id": 99,
+    "code": "1114028",
+    "name": "Florida",
+    "area": "urban"
+  },
+  {
+    "id": 205,
+    "city_id": 99,
+    "code": "1114029",
+    "name": "La Encarnación",
+    "area": "urban"
+  },
+  {
+    "id": 206,
+    "city_id": 99,
+    "code": "1114024",
+    "name": "San Felipe",
+    "area": "urban"
+  },
+  {
+    "id": 207,
+    "city_id": 99,
+    "code": "1114043",
+    "name": "Miraflores",
+    "area": "urban"
+  },
+  {
+    "id": 208,
+    "city_id": 99,
+    "code": "1114047",
+    "name": "Capilla del Monte",
+    "area": "urban"
+  },
+  {
+    "id": 209,
+    "city_id": 99,
+    "code": "1114044",
+    "name": "Villa Industrial",
+    "area": "urban"
+  },
+  {
+    "id": 210,
+    "city_id": 99,
+    "code": "1114042",
+    "name": "Los Nogales",
+    "area": "urban"
+  },
+  {
+    "id": 211,
+    "city_id": 99,
+    "code": null,
+    "name": "San Juan",
+    "area": null
+  },
+  {
+    "id": 212,
+    "city_id": 99,
+    "code": "1114030",
+    "name": "Lucerito",
+    "area": "urban"
+  },
+  {
+    "id": 213,
+    "city_id": 99,
+    "code": "1114031",
+    "name": "Santa Ana",
+    "area": "urban"
+  },
+  {
+    "id": 214,
+    "city_id": 99,
+    "code": "1114032",
+    "name": "Santa Cruz",
+    "area": "urban"
+  },
+  {
+    "id": 215,
+    "city_id": 99,
+    "code": "1114049",
+    "name": "Lérida",
+    "area": "urban"
+  },
+  {
+    "id": 216,
+    "city_id": 99,
+    "code": "1114041",
+    "name": "Tayazuapé",
+    "area": "urban"
+  },
+  {
+    "id": 217,
+    "city_id": 99,
+    "code": null,
+    "name": "Nueva Aurora",
+    "area": null
+  },
+  {
+    "id": 218,
+    "city_id": 99,
+    "code": "1114050",
+    "name": "Reducto",
+    "area": "urban"
+  },
+  {
+    "id": 219,
+    "city_id": 99,
+    "code": "1114048",
+    "name": "Rincón",
+    "area": "urban"
+  },
+  {
+    "id": 220,
+    "city_id": 99,
+    "code": "1114046",
+    "name": "Virgen del Rosario",
+    "area": "urban"
+  },
+  {
+    "id": 221,
+    "city_id": 99,
+    "code": "1114052",
+    "name": "La Victoria",
+    "area": "urban"
+  },
+  {
+    "id": 222,
+    "city_id": 99,
+    "code": "1114051",
+    "name": "Anahí",
+    "area": "urban"
+  },
+  {
+    "id": 223,
+    "city_id": 86,
+    "code": "1102001",
+    "name": "Costa Salinas",
+    "area": "urban"
+  },
+  {
+    "id": 224,
+    "city_id": 86,
+    "code": "1102011",
+    "name": "Santa Librada",
+    "area": "urban"
+  },
+  {
+    "id": 225,
+    "city_id": 86,
+    "code": "1102002",
+    "name": "Naranjaty",
+    "area": "urban"
+  },
+  {
+    "id": 226,
+    "city_id": 86,
+    "code": "1102010",
+    "name": "Costa Salinares",
+    "area": "urban"
+  },
+  {
+    "id": 227,
+    "city_id": 86,
+    "code": "1102013",
+    "name": "Aratirí",
+    "area": "urban"
+  },
+  {
+    "id": 228,
+    "city_id": 86,
+    "code": "1102012",
+    "name": "Puerta del Sol",
+    "area": "urban"
+  },
+  {
+    "id": 229,
+    "city_id": 86,
+    "code": "1102009",
+    "name": "Roberto L. Petit",
+    "area": "urban"
+  },
+  {
+    "id": 230,
+    "city_id": 86,
+    "code": null,
+    "name": "Casco Urbano",
+    "area": null
+  },
+  {
+    "id": 231,
+    "city_id": 86,
+    "code": "1102008",
+    "name": "Candelaria",
+    "area": "urban"
+  },
+  {
+    "id": 232,
+    "city_id": 86,
+    "code": "1102035",
+    "name": "San Roque",
+    "area": "urban"
+  },
+  {
+    "id": 233,
+    "city_id": 86,
+    "code": null,
+    "name": "Villa Militar",
+    "area": null
+  },
+  {
+    "id": 234,
+    "city_id": 86,
+    "code": "1102006",
+    "name": "Laurelty",
+    "area": "urban"
+  },
+  {
+    "id": 235,
+    "city_id": 86,
+    "code": "1102007",
+    "name": "Campos Verdes",
+    "area": "urban"
+  },
+  {
+    "id": 236,
+    "city_id": 86,
+    "code": "1102021",
+    "name": "Aldana Cañada",
+    "area": "urban"
+  },
+  {
+    "id": 237,
+    "city_id": 86,
+    "code": "1102020",
+    "name": "Toledo Cañada",
+    "area": "urban"
+  },
+  {
+    "id": 238,
+    "city_id": 86,
+    "code": "1102022",
+    "name": "Rojas Cañada",
+    "area": "urban"
+  },
+  {
+    "id": 239,
+    "city_id": 86,
+    "code": null,
+    "name": "Santa Rosa de Lima",
+    "area": null
+  },
+  {
+    "id": 240,
+    "city_id": 86,
+    "code": null,
+    "name": "Caacupemí",
+    "area": null
+  },
+  {
+    "id": 241,
+    "city_id": 86,
+    "code": "1102017",
+    "name": "San Lorenzo",
+    "area": "urban"
+  },
+  {
+    "id": 242,
+    "city_id": 86,
+    "code": "1102023",
+    "name": "Loma Barrero",
+    "area": "urban"
+  },
+  {
+    "id": 243,
+    "city_id": 86,
+    "code": "1102024",
+    "name": "Yataity",
+    "area": "urban"
+  },
+  {
+    "id": 244,
+    "city_id": 86,
+    "code": "1102016",
+    "name": "San Miguel",
+    "area": "urban"
+  },
+  {
+    "id": 245,
+    "city_id": 86,
+    "code": "1102036",
+    "name": "Santo Domingo",
+    "area": "urban"
+  },
+  {
+    "id": 246,
+    "city_id": 86,
+    "code": "1102025",
+    "name": "San Jorge",
+    "area": "urban"
+  },
+  {
+    "id": 247,
+    "city_id": 86,
+    "code": "1102014",
+    "name": "Loma Clavel",
+    "area": "urban"
+  },
+  {
+    "id": 248,
+    "city_id": 86,
+    "code": "1102015",
+    "name": "Torremolinos",
+    "area": "urban"
+  },
+  {
+    "id": 249,
+    "city_id": 86,
+    "code": "1102031",
+    "name": "Cerrito",
+    "area": "urban"
+  },
+  {
+    "id": 250,
+    "city_id": 86,
+    "code": "1102032",
+    "name": "Santísima Cruz",
+    "area": "urban"
+  },
+  {
+    "id": 251,
+    "city_id": 86,
+    "code": "1102033",
+    "name": "Santa Rita",
+    "area": "urban"
+  },
+  {
+    "id": 252,
+    "city_id": 86,
+    "code": "1102026",
+    "name": "Virgen del Pilar",
+    "area": "urban"
+  },
+  {
+    "id": 253,
+    "city_id": 86,
+    "code": "1102027",
+    "name": "Retiro",
+    "area": "urban"
+  },
+  {
+    "id": 254,
+    "city_id": 86,
+    "code": "1102028",
+    "name": "Posta Ybycuá",
+    "area": "urban"
+  },
+  {
+    "id": 255,
+    "city_id": 86,
+    "code": "1102037",
+    "name": "Kennedy",
+    "area": "urban"
+  },
+  {
+    "id": 256,
+    "city_id": 86,
+    "code": "1102030",
+    "name": "Ybyraró",
+    "area": "urban"
+  },
+  {
+    "id": 257,
+    "city_id": 86,
+    "code": "1102029",
+    "name": "Urugua'y",
+    "area": "urban"
+  },
+  {
+    "id": 258,
+    "city_id": 86,
+    "code": "1102034",
+    "name": "San Wenceslao",
+    "area": "urban"
+  },
+  {
+    "id": 259,
+    "city_id": 96,
+    "code": "1112001",
+    "name": "Villa Anita",
+    "area": "urban"
+  },
+  {
+    "id": 260,
+    "city_id": 96,
+    "code": "1112003",
+    "name": "Mbokajaty",
+    "area": "urban"
+  },
+  {
+    "id": 261,
+    "city_id": 96,
+    "code": "1112007",
+    "name": "Salinas",
+    "area": "urban"
+  },
+  {
+    "id": 262,
+    "city_id": 96,
+    "code": "1112005",
+    "name": "Centro",
+    "area": "urban"
+  },
+  {
+    "id": 263,
+    "city_id": 96,
+    "code": "1112004",
+    "name": "Vista Alegre",
+    "area": "urban"
+  },
+  {
+    "id": 264,
+    "city_id": 96,
+    "code": "1112018",
+    "name": "3 de Mayo",
+    "area": "urban"
+  },
+  {
+    "id": 265,
+    "city_id": 96,
+    "code": "1112002",
+    "name": "Pa'i Ñu",
+    "area": "urban"
+  },
+  {
+    "id": 266,
+    "city_id": 96,
+    "code": "1112012",
+    "name": "Rincón",
+    "area": "urban"
+  },
+  {
+    "id": 267,
+    "city_id": 96,
+    "code": "1112017",
+    "name": "Los Naranjos",
+    "area": "urban"
+  },
+  {
+    "id": 268,
+    "city_id": 96,
+    "code": "1112013",
+    "name": "Caaguazú",
+    "area": "urban"
+  },
+  {
+    "id": 269,
+    "city_id": 96,
+    "code": "1112015",
+    "name": "Cañadita",
+    "area": "urban"
+  },
+  {
+    "id": 270,
+    "city_id": 96,
+    "code": null,
+    "name": "San Carlos",
+    "area": null
+  },
+  {
+    "id": 271,
+    "city_id": 96,
+    "code": null,
+    "name": "San Miguel",
+    "area": null
+  },
+  {
+    "id": 272,
+    "city_id": 96,
+    "code": null,
+    "name": "Cerrito",
+    "area": null
+  },
+  {
+    "id": 273,
+    "city_id": 93,
+    "code": "1108027",
+    "name": "Isla San Francisco",
+    "area": "urban"
+  },
+  {
+    "id": 274,
+    "city_id": 93,
+    "code": "1108001",
+    "name": "Piquete Cue",
+    "area": "urban"
+  },
+  {
+    "id": 275,
+    "city_id": 93,
+    "code": null,
+    "name": "El Peñón",
+    "area": null
+  },
+  {
+    "id": 276,
+    "city_id": 93,
+    "code": null,
+    "name": "Rincón del Peñón Oeste",
+    "area": null
+  },
+  {
+    "id": 277,
+    "city_id": 93,
+    "code": null,
+    "name": "Rincón del Peñón Este",
+    "area": null
+  },
+  {
+    "id": 278,
+    "city_id": 93,
+    "code": "1108003",
+    "name": "Centro Santa Lucía",
+    "area": "urban"
+  },
+  {
+    "id": 279,
+    "city_id": 93,
+    "code": "1108023",
+    "name": "Costa Azul",
+    "area": "urban"
+  },
+  {
+    "id": 280,
+    "city_id": 93,
+    "code": "1108024",
+    "name": "San Marcos",
+    "area": "urban"
+  },
+  {
+    "id": 281,
+    "city_id": 93,
+    "code": "1108025",
+    "name": "Pilar del Norte",
+    "area": "urban"
+  },
+  {
+    "id": 282,
+    "city_id": 93,
+    "code": null,
+    "name": "Centro",
+    "area": null
+  },
+  {
+    "id": 283,
+    "city_id": 93,
+    "code": "1108012",
+    "name": "Paso Correo",
+    "area": "urban"
+  },
+  {
+    "id": 284,
+    "city_id": 93,
+    "code": null,
+    "name": "Salado",
+    "area": null
+  },
+  {
+    "id": 285,
+    "city_id": 93,
+    "code": "1108016",
+    "name": "Montaña Alta",
+    "area": "urban"
+  },
+  {
+    "id": 286,
+    "city_id": 93,
+    "code": "1108017",
+    "name": "Mbayué",
+    "area": "urban"
+  },
+  {
+    "id": 287,
+    "city_id": 93,
+    "code": "1108018",
+    "name": "Aguapey",
+    "area": "urban"
+  },
+  {
+    "id": 288,
+    "city_id": 93,
+    "code": "1108019",
+    "name": "Isla Aranda",
+    "area": "urban"
+  },
+  {
+    "id": 289,
+    "city_id": 93,
+    "code": "1108020",
+    "name": "Colonia Juan de Salazar",
+    "area": "urban"
+  },
+  {
+    "id": 290,
+    "city_id": 93,
+    "code": "1108021",
+    "name": "Isla Aveiro",
+    "area": "urban"
+  },
+  {
+    "id": 291,
+    "city_id": 6,
+    "code": "1001041",
+    "name": "Acaray",
+    "area": "urban"
+  },
+  {
+    "id": 292,
+    "city_id": 6,
+    "code": null,
+    "name": "Jardín del Este",
+    "area": null
+  },
+  {
+    "id": 293,
+    "city_id": 6,
+    "code": "1001003",
+    "name": "San Juan",
+    "area": "urban"
+  },
+  {
+    "id": 294,
+    "city_id": 6,
+    "code": "1001004",
+    "name": "Don Bosco",
+    "area": "urban"
+  },
+  {
+    "id": 295,
+    "city_id": 6,
+    "code": "1001030",
+    "name": "Carolina",
+    "area": "urban"
+  },
+  {
+    "id": 296,
+    "city_id": 6,
+    "code": "1001029",
+    "name": "La Blanca",
+    "area": "urban"
+  },
+  {
+    "id": 297,
+    "city_id": 6,
+    "code": "1001028",
+    "name": "Che La Reina",
+    "area": "urban"
+  },
+  {
+    "id": 298,
+    "city_id": 6,
+    "code": "1001008",
+    "name": "Pablo Rojas",
+    "area": "urban"
+  },
+  {
+    "id": 299,
+    "city_id": 6,
+    "code": "1001009",
+    "name": "San Blas",
+    "area": "urban"
+  },
+  {
+    "id": 300,
+    "city_id": 6,
+    "code": "1001010",
+    "name": "Microcentro",
+    "area": "urban"
+  },
+  {
+    "id": 301,
+    "city_id": 6,
+    "code": "1001011",
+    "name": "Juan Emilio O'Leary",
+    "area": "urban"
+  },
+  {
+    "id": 302,
+    "city_id": 6,
+    "code": null,
+    "name": "Área 2",
+    "area": null
+  },
+  {
+    "id": 303,
+    "city_id": 6,
+    "code": "1001020",
+    "name": "Remansito",
+    "area": "urban"
+  },
+  {
+    "id": 304,
+    "city_id": 6,
+    "code": null,
+    "name": "Bernardino Caballero",
+    "area": null
+  },
+  {
+    "id": 305,
+    "city_id": 6,
+    "code": "1001038",
+    "name": "Área 3",
+    "area": "urban"
+  },
+  {
+    "id": 306,
+    "city_id": 6,
+    "code": "1001037",
+    "name": "Área 4",
+    "area": "urban"
+  },
+  {
+    "id": 307,
+    "city_id": 6,
+    "code": "1001012",
+    "name": "Boquerón",
+    "area": "urban"
+  },
+  {
+    "id": 308,
+    "city_id": 6,
+    "code": "1001013",
+    "name": "Área 1",
+    "area": "urban"
+  },
+  {
+    "id": 309,
+    "city_id": 6,
+    "code": "1001017",
+    "name": "Área 8",
+    "area": "urban"
+  },
+  {
+    "id": 310,
+    "city_id": 6,
+    "code": "1001036",
+    "name": "San Lucas",
+    "area": "urban"
+  },
+  {
+    "id": 311,
+    "city_id": 6,
+    "code": "1001023",
+    "name": "Santa Ana",
+    "area": "urban"
+  },
+  {
+    "id": 312,
+    "city_id": 6,
+    "code": "1001015",
+    "name": "Villa 23 de Octubre",
+    "area": "urban"
+  },
+  {
+    "id": 313,
+    "city_id": 6,
+    "code": "1001033",
+    "name": "San Alfredo",
+    "area": "urban"
+  },
+  {
+    "id": 314,
+    "city_id": 6,
+    "code": "1001014",
+    "name": "San José",
+    "area": "urban"
+  },
+  {
+    "id": 315,
+    "city_id": 6,
+    "code": "1001035",
+    "name": "San Isidro",
+    "area": "urban"
+  },
+  {
+    "id": 316,
+    "city_id": 6,
+    "code": "1001034",
+    "name": "Villa Fanny",
+    "area": "urban"
+  },
+  {
+    "id": 317,
+    "city_id": 6,
+    "code": "1001024",
+    "name": "Ciudad Nueva",
+    "area": "urban"
+  },
+  {
+    "id": 318,
+    "city_id": 6,
+    "code": null,
+    "name": "Jesuitas",
+    "area": null
+  },
+  {
+    "id": 319,
+    "city_id": 6,
+    "code": null,
+    "name": "José Félix Bogado",
+    "area": null
+  },
+  {
+    "id": 320,
+    "city_id": 6,
+    "code": null,
+    "name": "Monday",
+    "area": null
+  },
+  {
+    "id": 321,
+    "city_id": 10,
+    "code": "1005023",
+    "name": "Paraná Country Club",
+    "area": "urban"
+  },
+  {
+    "id": 322,
+    "city_id": 10,
+    "code": "1005022",
+    "name": "Itaipú",
+    "area": "urban"
+  },
+  {
+    "id": 323,
+    "city_id": 10,
+    "code": "1005002",
+    "name": "San Francisco",
+    "area": "urban"
+  },
+  {
+    "id": 324,
+    "city_id": 10,
+    "code": "1005016",
+    "name": "San Miguel",
+    "area": "urban"
+  },
+  {
+    "id": 325,
+    "city_id": 10,
+    "code": "1005015",
+    "name": "Caacupemí",
+    "area": "urban"
+  },
+  {
+    "id": 326,
+    "city_id": 10,
+    "code": "1005014",
+    "name": "Aurora",
+    "area": "urban"
+  },
+  {
+    "id": 327,
+    "city_id": 10,
+    "code": "1005009",
+    "name": "San Lorenzo",
+    "area": "urban"
+  },
+  {
+    "id": 328,
+    "city_id": 10,
+    "code": "1005013",
+    "name": "Bella Vista",
+    "area": "urban"
+  },
+  {
+    "id": 329,
+    "city_id": 10,
+    "code": "1005010",
+    "name": "San Pablo",
+    "area": "urban"
+  },
+  {
+    "id": 330,
+    "city_id": 10,
+    "code": "1005011",
+    "name": "Santo Domingo",
+    "area": "urban"
+  },
+  {
+    "id": 331,
+    "city_id": 10,
+    "code": null,
+    "name": "Área 6",
+    "area": null
+  },
+  {
+    "id": 332,
+    "city_id": 10,
+    "code": "1005001",
+    "name": "San Antonio",
+    "area": "urban"
+  },
+  {
+    "id": 333,
+    "city_id": 10,
+    "code": "1005007",
+    "name": "Ntra. Sra. de la Asunción",
+    "area": "urban"
+  },
+  {
+    "id": 334,
+    "city_id": 10,
+    "code": "1005012",
+    "name": "Fátima",
+    "area": "urban"
+  },
+  {
+    "id": 335,
+    "city_id": 10,
+    "code": "1005006",
+    "name": "San Carlos",
+    "area": "urban"
+  },
+  {
+    "id": 336,
+    "city_id": 10,
+    "code": "1005004",
+    "name": "San Ramón",
+    "area": "urban"
+  },
+  {
+    "id": 337,
+    "city_id": 10,
+    "code": "1005019",
+    "name": "Niño Jesús",
+    "area": "urban"
+  },
+  {
+    "id": 338,
+    "city_id": 10,
+    "code": "1005005",
+    "name": "San José",
+    "area": "urban"
+  },
+  {
+    "id": 339,
+    "city_id": 10,
+    "code": "1005003",
+    "name": "Mariscal López",
+    "area": "urban"
+  },
+  {
+    "id": 340,
+    "city_id": 10,
+    "code": "1005017",
+    "name": "Nueva Esperanza",
+    "area": "urban"
+  },
+  {
+    "id": 341,
+    "city_id": 10,
+    "code": "1005018",
+    "name": "María Magdalena",
+    "area": "urban"
+  },
+  {
+    "id": 342,
+    "city_id": 10,
+    "code": "1005020",
+    "name": "Villa Deportiva",
+    "area": "urban"
+  },
+  {
+    "id": 343,
+    "city_id": 10,
+    "code": "1005021",
+    "name": "Trigal 3",
+    "area": "urban"
+  },
+  {
+    "id": 344,
+    "city_id": 10,
+    "code": "1005360",
+    "name": "Tatí Yupí",
+    "area": "rural"
+  },
+  {
+    "id": 345,
+    "city_id": 10,
+    "code": "1005500",
+    "name": "Santa Elena",
+    "area": "rural"
+  },
+  {
+    "id": 346,
+    "city_id": 10,
+    "code": "1005480",
+    "name": "Santa Rosa",
+    "area": "rural"
+  },
+  {
+    "id": 347,
+    "city_id": 10,
+    "code": "1005350",
+    "name": "Tacurú Pucú",
+    "area": "rural"
+  },
+  {
+    "id": 348,
+    "city_id": 10,
+    "code": "1005340",
+    "name": "Orlando Kue",
+    "area": "rural"
+  },
+  {
+    "id": 349,
+    "city_id": 10,
+    "code": "1005470",
+    "name": "Mandu'ará",
+    "area": "rural"
+  },
+  {
+    "id": 350,
+    "city_id": 10,
+    "code": "1005510",
+    "name": "San Francisco",
+    "area": "rural"
+  },
+  {
+    "id": 351,
+    "city_id": 10,
+    "code": "1005420",
+    "name": "Félix de Azara",
+    "area": "rural"
+  },
+  {
+    "id": 352,
+    "city_id": 10,
+    "code": "1005390",
+    "name": "San Miguel",
+    "area": "rural"
+  },
+  {
+    "id": 353,
+    "city_id": 10,
+    "code": "1005370",
+    "name": "San Roque",
+    "area": "rural"
+  },
+  {
+    "id": 354,
+    "city_id": 10,
+    "code": "1005330",
+    "name": "Paso Itá",
+    "area": "rural"
+  },
+  {
+    "id": 355,
+    "city_id": 10,
+    "code": "1005380",
+    "name": "Colonia Acaray",
+    "area": "rural"
+  },
+  {
+    "id": 356,
+    "city_id": 10,
+    "code": "1005520",
+    "name": "Santa Mónica",
+    "area": "rural"
+  },
+  {
+    "id": 357,
+    "city_id": 10,
+    "code": null,
+    "name": "Bella Vista del Aguaraymi",
+    "area": null
+  },
+  {
+    "id": 358,
+    "city_id": 10,
+    "code": "1005320",
+    "name": "Colonia Toryvete",
+    "area": "rural"
+  },
+  {
+    "id": 359,
+    "city_id": 10,
+    "code": "1005280",
+    "name": "Colonia Laura",
+    "area": "rural"
+  },
+  {
+    "id": 360,
+    "city_id": 10,
+    "code": "1005450",
+    "name": "Independiente",
+    "area": "rural"
+  },
+  {
+    "id": 361,
+    "city_id": 10,
+    "code": "1005270",
+    "name": "Acaraymí",
+    "area": "rural"
+  },
+  {
+    "id": 362,
+    "city_id": 10,
+    "code": "1005230",
+    "name": "Maracamoa",
+    "area": "rural"
+  },
+  {
+    "id": 363,
+    "city_id": 10,
+    "code": "1005150",
+    "name": "Nueva Fortuna",
+    "area": "rural"
+  },
+  {
+    "id": 364,
+    "city_id": 10,
+    "code": "1005027",
+    "name": "Colonia La Fortuna",
+    "area": "suburban"
+  },
+  {
+    "id": 365,
+    "city_id": 10,
+    "code": "1005460",
+    "name": "La Fortuna Unida",
+    "area": "rural"
+  },
+  {
+    "id": 366,
+    "city_id": 10,
+    "code": "1005130",
+    "name": "Colonia Nueva Esperanza",
+    "area": "rural"
+  },
+  {
+    "id": 367,
+    "city_id": 163,
+    "code": "0701042",
+    "name": "Chaipé",
+    "area": "urban"
+  },
+  {
+    "id": 368,
+    "city_id": 163,
+    "code": "0701026",
+    "name": "San Pedro",
+    "area": "urban"
+  },
+  {
+    "id": 369,
+    "city_id": 163,
+    "code": "0701040",
+    "name": "Curupayty",
+    "area": "urban"
+  },
+  {
+    "id": 370,
+    "city_id": 163,
+    "code": "0701041",
+    "name": "San Antonio",
+    "area": "urban"
+  },
+  {
+    "id": 371,
+    "city_id": 163,
+    "code": "0701024",
+    "name": "Ka'aguy Rory",
+    "area": "urban"
+  },
+  {
+    "id": 372,
+    "city_id": 163,
+    "code": "0701025",
+    "name": "Quiteria",
+    "area": "urban"
+  },
+  {
+    "id": 373,
+    "city_id": 163,
+    "code": "0701028",
+    "name": "Nueva Esperanza",
+    "area": "urban"
+  },
+  {
+    "id": 374,
+    "city_id": 163,
+    "code": "0701023",
+    "name": "María Auxiliadora",
+    "area": "urban"
+  },
+  {
+    "id": 375,
+    "city_id": 163,
+    "code": "0701022",
+    "name": "Kennedy",
+    "area": "urban"
+  },
+  {
+    "id": 376,
+    "city_id": 163,
+    "code": "0701021",
+    "name": "Mbói Ka'e",
+    "area": "urban"
+  },
+  {
+    "id": 377,
+    "city_id": 163,
+    "code": "0701013",
+    "name": "Santa Rosa",
+    "area": "urban"
+  },
+  {
+    "id": 378,
+    "city_id": 163,
+    "code": "0701010",
+    "name": "San Blas",
+    "area": "urban"
+  },
+  {
+    "id": 379,
+    "city_id": 163,
+    "code": "0701014",
+    "name": "Padre Bolik",
+    "area": "urban"
+  },
+  {
+    "id": 380,
+    "city_id": 163,
+    "code": "0701015",
+    "name": "General Bernardino Caballero",
+    "area": "urban"
+  },
+  {
+    "id": 381,
+    "city_id": 163,
+    "code": "0701016",
+    "name": "La Paz",
+    "area": "urban"
+  },
+  {
+    "id": 382,
+    "city_id": 163,
+    "code": "0701018",
+    "name": "Villa Cándida",
+    "area": "urban"
+  },
+  {
+    "id": 383,
+    "city_id": 163,
+    "code": "0701001",
+    "name": "Boquerón",
+    "area": "urban"
+  },
+  {
+    "id": 384,
+    "city_id": 163,
+    "code": null,
+    "name": "Centro",
+    "area": null
+  },
+  {
+    "id": 385,
+    "city_id": 163,
+    "code": "0701008",
+    "name": "Carlos Antonio López",
+    "area": "urban"
+  },
+  {
+    "id": 386,
+    "city_id": 163,
+    "code": "0701002",
+    "name": "Inmaculada Concepción",
+    "area": "urban"
+  },
+  {
+    "id": 387,
+    "city_id": 163,
+    "code": "0701003",
+    "name": "Zona Alta",
+    "area": "urban"
+  },
+  {
+    "id": 388,
+    "city_id": 163,
+    "code": "0701043",
+    "name": "Juan León Mallorquín",
+    "area": "urban"
+  },
+  {
+    "id": 389,
+    "city_id": 163,
+    "code": "0701009",
+    "name": "La Catedral",
+    "area": "urban"
+  },
+  {
+    "id": 390,
+    "city_id": 163,
+    "code": "0701004",
+    "name": "La Victoria",
+    "area": "urban"
+  },
+  {
+    "id": 391,
+    "city_id": 163,
+    "code": "0701019",
+    "name": "Poti'y",
+    "area": "urban"
+  },
+  {
+    "id": 392,
+    "city_id": 163,
+    "code": "0701005",
+    "name": "Obrero",
+    "area": "urban"
+  },
+  {
+    "id": 393,
+    "city_id": 163,
+    "code": "0701012",
+    "name": "Ciudad Nueva",
+    "area": "urban"
+  },
+  {
+    "id": 394,
+    "city_id": 163,
+    "code": "0701006",
+    "name": "San Roque González",
+    "area": "urban"
+  },
+  {
+    "id": 395,
+    "city_id": 163,
+    "code": "0701020",
+    "name": "Buena Vista",
+    "area": "urban"
+  },
+  {
+    "id": 396,
+    "city_id": 163,
+    "code": "0701007",
+    "name": "Pacu Kua",
+    "area": "urban"
+  },
+  {
+    "id": 397,
+    "city_id": 163,
+    "code": "0701029",
+    "name": "Sagrada Familia",
+    "area": "urban"
+  },
+  {
+    "id": 398,
+    "city_id": 163,
+    "code": "0701030",
+    "name": "Fátima",
+    "area": "urban"
+  },
+  {
+    "id": 399,
+    "city_id": 163,
+    "code": "0701230",
+    "name": "San Isidro",
+    "area": "rural"
+  },
+  {
+    "id": 400,
+    "city_id": 163,
+    "code": "0701130",
+    "name": "Santa María Santillán",
+    "area": "rural"
+  },
+  {
+    "id": 401,
+    "city_id": 163,
+    "code": "0701048",
+    "name": "Itá Angu'a",
+    "area": "suburban"
+  },
+  {
+    "id": 402,
+    "city_id": 163,
+    "code": "0701240",
+    "name": "Nueva Ucrania",
+    "area": "rural"
+  },
+  {
+    "id": 403,
+    "city_id": 163,
+    "code": "0701220",
+    "name": "4 Potrero",
+    "area": "rural"
+  },
+  {
+    "id": 404,
+    "city_id": 163,
+    "code": "0701160",
+    "name": "Cerrito",
+    "area": "rural"
+  },
+  {
+    "id": 405,
+    "city_id": 163,
+    "code": "0701270",
+    "name": "Santa Elena",
+    "area": "rural"
+  },
+  {
+    "id": 406,
+    "city_id": 163,
+    "code": "0701150",
+    "name": "San José Obrero",
+    "area": "rural"
+  },
+  {
+    "id": 407,
+    "city_id": 163,
+    "code": "0701200",
+    "name": "Urú Sapucái",
+    "area": "rural"
+  },
+  {
+    "id": 408,
+    "city_id": 163,
+    "code": null,
+    "name": "San Isidro Sapucái",
+    "area": null
+  },
+  {
+    "id": 409,
+    "city_id": 163,
+    "code": "0701190",
+    "name": "San Luis",
+    "area": "rural"
+  },
+  {
+    "id": 410,
+    "city_id": 163,
+    "code": "0701044",
+    "name": "Santo Domingo",
+    "area": "suburban"
+  },
+  {
+    "id": 411,
+    "city_id": 163,
+    "code": "0701045",
+    "name": "Itá Paso",
+    "area": "suburban"
+  },
+  {
+    "id": 412,
+    "city_id": 163,
+    "code": "0701360",
+    "name": "Paraíso",
+    "area": "rural"
+  },
+  {
+    "id": 413,
+    "city_id": 163,
+    "code": null,
+    "name": "Santa Cruz",
+    "area": null
+  },
+  {
+    "id": 414,
+    "city_id": 163,
+    "code": "0701046",
+    "name": "Los Arrabales",
+    "area": "suburban"
+  },
+  {
+    "id": 415,
+    "city_id": 163,
+    "code": "0701330",
+    "name": "8 de Diciembre",
+    "area": "rural"
+  },
+  {
+    "id": 416,
+    "city_id": 163,
+    "code": "0701400",
+    "name": "San Rafael",
+    "area": "rural"
+  },
+  {
+    "id": 417,
+    "city_id": 152,
+    "code": "0401001",
+    "name": "Tuyutimí",
+    "area": "urban"
+  },
+  {
+    "id": 418,
+    "city_id": 152,
+    "code": "0401004",
+    "name": "Lomas Valentinas",
+    "area": "urban"
+  },
+  {
+    "id": 419,
+    "city_id": 152,
+    "code": null,
+    "name": "Urbano",
+    "area": null
+  },
+  {
+    "id": 420,
+    "city_id": 152,
+    "code": "0401006",
+    "name": "Estación",
+    "area": "urban"
+  },
+  {
+    "id": 421,
+    "city_id": 152,
+    "code": "0401007",
+    "name": "Santa Librada",
+    "area": "urban"
+  },
+  {
+    "id": 422,
+    "city_id": 152,
+    "code": null,
+    "name": "Cristo Rey",
+    "area": null
+  },
+  {
+    "id": 423,
+    "city_id": 152,
+    "code": "0401005",
+    "name": "Centro",
+    "area": "urban"
+  },
+  {
+    "id": 424,
+    "city_id": 152,
+    "code": null,
+    "name": "Salesiano",
+    "area": null
+  },
+  {
+    "id": 425,
+    "city_id": 152,
+    "code": "0401008",
+    "name": "Santa Lucía",
+    "area": "urban"
+  },
+  {
+    "id": 426,
+    "city_id": 152,
+    "code": null,
+    "name": "Curuzú Francisco",
+    "area": null
+  },
+  {
+    "id": 427,
+    "city_id": 152,
+    "code": null,
+    "name": "San Blas",
+    "area": null
+  },
+  {
+    "id": 428,
+    "city_id": 152,
+    "code": null,
+    "name": "Yvyrá Rovi",
+    "area": null
+  },
+  {
+    "id": 429,
+    "city_id": 152,
+    "code": "0401003",
+    "name": "San Miguel",
+    "area": "urban"
+  },
+  {
+    "id": 430,
+    "city_id": 152,
+    "code": "0401002",
+    "name": "Yvaroty",
+    "area": "urban"
+  },
+  {
+    "id": 431,
+    "city_id": 152,
+    "code": "0401110",
+    "name": "Caroveni",
+    "area": "rural"
+  },
+  {
+    "id": 432,
+    "city_id": 152,
+    "code": "0401290",
+    "name": "Costa Espinillo",
+    "area": "rural"
+  },
+  {
+    "id": 433,
+    "city_id": 152,
+    "code": "0401130",
+    "name": "Potrero Báez",
+    "area": "rural"
+  },
+  {
+    "id": 434,
+    "city_id": 152,
+    "code": "0401120",
+    "name": "Potrero Isla",
+    "area": "rural"
+  },
+  {
+    "id": 435,
+    "city_id": 152,
+    "code": null,
+    "name": "Tuyutí Guazu",
+    "area": null
+  },
+  {
+    "id": 436,
+    "city_id": 152,
+    "code": "0401250",
+    "name": "Rosado",
+    "area": "rural"
+  },
+  {
+    "id": 437,
+    "city_id": 152,
+    "code": "0401360",
+    "name": "Loma San Francisco",
+    "area": "rural"
+  },
+  {
+    "id": 438,
+    "city_id": 152,
+    "code": "0401350",
+    "name": "Cañada San Juan",
+    "area": "rural"
+  },
+  {
+    "id": 439,
+    "city_id": 152,
+    "code": "0401220",
+    "name": "Lemos",
+    "area": "rural"
+  },
+  {
+    "id": 440,
+    "city_id": 152,
+    "code": "0401009",
+    "name": "Itá Yvú",
+    "area": "suburban"
+  },
+  {
+    "id": 441,
+    "city_id": 152,
+    "code": "0401280",
+    "name": "Punta Kupé",
+    "area": "rural"
+  },
+  {
+    "id": 442,
+    "city_id": 152,
+    "code": "0401230",
+    "name": "14 de Mayo",
+    "area": "rural"
+  },
+  {
+    "id": 443,
+    "city_id": 152,
+    "code": "0401190",
+    "name": "Ytororó",
+    "area": "rural"
+  },
+  {
+    "id": 444,
+    "city_id": 152,
+    "code": "0401210",
+    "name": "Doña Juana",
+    "area": "rural"
+  },
+  {
+    "id": 445,
+    "city_id": 152,
+    "code": "0401380",
+    "name": "Santa Rosa",
+    "area": "rural"
+  },
+  {
+    "id": 446,
+    "city_id": 152,
+    "code": "0401340",
+    "name": "Cañada Tapé Ka'aguy",
+    "area": "rural"
+  },
+  {
+    "id": 447,
+    "city_id": 152,
+    "code": "0401330",
+    "name": "Cañadamí",
+    "area": "rural"
+  },
+  {
+    "id": 448,
+    "city_id": 152,
+    "code": "0401320",
+    "name": "Potrero San Francisco",
+    "area": "rural"
+  },
+  {
+    "id": 449,
+    "city_id": 152,
+    "code": "0401160",
+    "name": "Rincón",
+    "area": "rural"
+  },
+  {
+    "id": 450,
+    "city_id": 152,
+    "code": "0401200",
+    "name": "Potrerito",
+    "area": "rural"
+  },
+  {
+    "id": 451,
+    "city_id": 152,
+    "code": "0401180",
+    "name": "Mbopi Kua",
+    "area": "rural"
+  },
+  {
+    "id": 452,
+    "city_id": 152,
+    "code": "0401170",
+    "name": "Pisadera",
+    "area": "rural"
+  },
+  {
+    "id": 453,
+    "city_id": 6,
+    "code": "1001042",
+    "name": "29 de Setiembre",
+    "area": "urban"
+  },
+  {
+    "id": 454,
+    "city_id": 6,
+    "code": "1001046",
+    "name": "Defensores del Chaco",
+    "area": "urban"
+  },
+  {
+    "id": 455,
+    "city_id": 6,
+    "code": "1001025",
+    "name": "Juan Pablo II",
+    "area": "urban"
+  },
+  {
+    "id": 456,
+    "city_id": 6,
+    "code": "1001043",
+    "name": "María Auxiliadora",
+    "area": "urban"
+  },
+  {
+    "id": 457,
+    "city_id": 6,
+    "code": "1001044",
+    "name": "San Roque",
+    "area": "urban"
+  },
+  {
+    "id": 458,
+    "city_id": 6,
+    "code": "1001047",
+    "name": "San Vicente de Paul",
+    "area": "urban"
+  },
+  {
+    "id": 459,
+    "city_id": 6,
+    "code": "1001053",
+    "name": "Santa Lucía",
+    "area": "urban"
+  },
+  {
+    "id": 460,
+    "city_id": 6,
+    "code": "1001040",
+    "name": "Virgen Ntra. Sra. del Huerto",
+    "area": "urban"
+  },
+  {
+    "id": 461,
+    "city_id": 6,
+    "code": "1001045",
+    "name": "Virgen de Fátima",
+    "area": "urban"
+  },
+  {
+    "id": 462,
+    "city_id": 10,
+    "code": "1005026",
+    "name": "San Cayetano",
+    "area": "urban"
+  },
+  {
+    "id": 463,
+    "city_id": 10,
+    "code": "1005025",
+    "name": "San Isidro II",
+    "area": "urban"
+  },
+  {
+    "id": 464,
+    "city_id": 86,
+    "code": "1102018",
+    "name": "Capsa",
+    "area": "urban"
+  },
+  {
+    "id": 465,
+    "city_id": 86,
+    "code": "1102005",
+    "name": "Las Mercedes",
+    "area": "urban"
+  },
+  {
+    "id": 466,
+    "city_id": 86,
+    "code": "1102039",
+    "name": "María Cristina",
+    "area": "urban"
+  },
+  {
+    "id": 467,
+    "city_id": 86,
+    "code": "1102003",
+    "name": "San Blas",
+    "area": "urban"
+  },
+  {
+    "id": 468,
+    "city_id": 86,
+    "code": "1102019",
+    "name": "San Luis",
+    "area": "urban"
+  },
+  {
+    "id": 469,
+    "city_id": 86,
+    "code": "1102004",
+    "name": "San Patricio",
+    "area": "urban"
+  },
+  {
+    "id": 470,
+    "city_id": 86,
+    "code": "1102041",
+    "name": "Santa Silvia",
+    "area": "urban"
+  },
+  {
+    "id": 471,
+    "city_id": 86,
+    "code": "1102040",
+    "name": "Virgen del Carmen",
+    "area": "urban"
+  },
+  {
+    "id": 472,
+    "city_id": 87,
+    "code": "1103010",
+    "name": "Bernardino Caballero",
+    "area": "urban"
+  },
+  {
+    "id": 473,
+    "city_id": 87,
+    "code": "1103008",
+    "name": "Domingo Savio",
+    "area": "urban"
+  },
+  {
+    "id": 474,
+    "city_id": 87,
+    "code": "1103005",
+    "name": "Estanzuela",
+    "area": "urban"
+  },
+  {
+    "id": 475,
+    "city_id": 87,
+    "code": "1103013",
+    "name": "Itá Ka'aguy",
+    "area": "urban"
+  },
+  {
+    "id": 476,
+    "city_id": 87,
+    "code": "1103011",
+    "name": "Kokue Guasu",
+    "area": "urban"
+  },
+  {
+    "id": 477,
+    "city_id": 87,
+    "code": "1103003",
+    "name": "Laguna Grande",
+    "area": "urban"
+  },
+  {
+    "id": 478,
+    "city_id": 87,
+    "code": "1103007",
+    "name": "Laguna Sati",
+    "area": "urban"
+  },
+  {
+    "id": 479,
+    "city_id": 87,
+    "code": "1103001",
+    "name": "Orilla del Campo Grande",
+    "area": "urban"
+  },
+  {
+    "id": 480,
+    "city_id": 87,
+    "code": "1103012",
+    "name": "Pitiantuta",
+    "area": "urban"
+  },
+  {
+    "id": 481,
+    "city_id": 87,
+    "code": "1103018",
+    "name": "Residentas",
+    "area": "urban"
+  },
+  {
+    "id": 482,
+    "city_id": 87,
+    "code": "1103016",
+    "name": "San Antonio",
+    "area": "urban"
+  },
+  {
+    "id": 483,
+    "city_id": 87,
+    "code": "1103015",
+    "name": "San Juan",
+    "area": "urban"
+  },
+  {
+    "id": 484,
+    "city_id": 87,
+    "code": "1103014",
+    "name": "Tres Bocas",
+    "area": "urban"
+  },
+  {
+    "id": 485,
+    "city_id": 87,
+    "code": "1103002",
+    "name": "Villa Ofelia",
+    "area": "urban"
+  },
+  {
+    "id": 486,
+    "city_id": 93,
+    "code": "1108015",
+    "name": "8 de Diciembre",
+    "area": "urban"
+  },
+  {
+    "id": 487,
+    "city_id": 93,
+    "code": "1108010",
+    "name": "Centro Buena Vista",
+    "area": "urban"
+  },
+  {
+    "id": 488,
+    "city_id": 93,
+    "code": "1108004",
+    "name": "Centro San Antonio",
+    "area": "urban"
+  },
+  {
+    "id": 489,
+    "city_id": 93,
+    "code": "1108005",
+    "name": "Centro San Francisco",
+    "area": "urban"
+  },
+  {
+    "id": 490,
+    "city_id": 93,
+    "code": "1108007",
+    "name": "Centro San José",
+    "area": "urban"
+  },
+  {
+    "id": 491,
+    "city_id": 93,
+    "code": "1108009",
+    "name": "Centro San Miguel",
+    "area": "urban"
+  },
+  {
+    "id": 492,
+    "city_id": 93,
+    "code": "1108011",
+    "name": "Centro San Pedro",
+    "area": "urban"
+  },
+  {
+    "id": 493,
+    "city_id": 93,
+    "code": "1108008",
+    "name": "Centro San Roque",
+    "area": "urban"
+  },
+  {
+    "id": 494,
+    "city_id": 93,
+    "code": "1108006",
+    "name": "Centro Santa Librada",
+    "area": "urban"
+  },
+  {
+    "id": 495,
+    "city_id": 93,
+    "code": "1108014",
+    "name": "Salado Guazú",
+    "area": "urban"
+  },
+  {
+    "id": 496,
+    "city_id": 93,
+    "code": "1108022",
+    "name": "San Antonio - Ferusa",
+    "area": "urban"
+  },
+  {
+    "id": 497,
+    "city_id": 95,
+    "code": "1110019",
+    "name": "Central II",
+    "area": "urban"
+  },
+  {
+    "id": 498,
+    "city_id": 99,
+    "code": "1114053",
+    "name": "Capellanía",
+    "area": "urban"
+  },
+  {
+    "id": 499,
+    "city_id": 99,
+    "code": "1114054",
+    "name": "Lote Guasu",
+    "area": "urban"
+  },
+  {
+    "id": 500,
+    "city_id": 99,
+    "code": "1114040",
+    "name": "Santísima Trinidad",
+    "area": "urban"
+  },
+  {
+    "id": 501,
+    "city_id": 163,
+    "code": "0701011",
+    "name": "Hospital",
+    "area": "urban"
+  },
+  {
+    "id": 502,
+    "city_id": 163,
+    "code": "0701039",
+    "name": "San Pedro Kurupayty",
+    "area": "urban"
+  }
 ]

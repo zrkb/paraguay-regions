@@ -1,1544 +1,1843 @@
 [
   {
     "id": 1,
-    "department_id": 1,
+    "department_id": 18,
+    "code": "0000",
     "name": "Asunción",
-    "population": 522287
+    "population": 462241
   },
   {
     "id": 2,
     "department_id": 17,
+    "code": "1704",
     "name": "Bahía Negra",
-    "population": 2498
+    "population": 2768
   },
   {
     "id": 3,
     "department_id": 17,
+    "code": "1705",
     "name": "Carmelo Peralta",
-    "population": 4479
+    "population": 4402
   },
   {
     "id": 4,
     "department_id": 17,
+    "code": "1702",
     "name": "Puerto Casado",
-    "population": 6202
+    "population": 5439
   },
   {
     "id": 5,
     "department_id": 17,
+    "code": "1701",
     "name": "Fuerte Olimpo",
-    "population": 4369
+    "population": 4586
   },
   {
     "id": 6,
     "department_id": 11,
+    "code": "1001",
     "name": "Ciudad del Este",
-    "population": 301815
+    "population": 325819
   },
   {
     "id": 7,
     "department_id": 11,
-    "name": "Doctor Juan León Mallorquín",
-    "population": 22244
+    "code": "1004",
+    "name": "Dr. Juan León Mallorquín",
+    "population": 16144
   },
   {
     "id": 8,
     "department_id": 11,
-    "name": "Doctor Raúl Peña",
-    "population": 9250
+    "code": "1022",
+    "name": "Dr. Raúl Peña",
+    "population": 5617
   },
   {
     "id": 9,
     "department_id": 11,
+    "code": "1003",
     "name": "Domingo Martínez de Irala",
-    "population": 5845
+    "population": 5035
   },
   {
     "id": 10,
     "department_id": 11,
+    "code": "1005",
     "name": "Hernandarias",
-    "population": 79690
+    "population": 83285
   },
   {
     "id": 11,
     "department_id": 11,
+    "code": "1019",
     "name": "Iruña",
-    "population": 6208
+    "population": 3943
   },
   {
     "id": 12,
     "department_id": 11,
+    "code": "1006",
     "name": "Itakyry",
-    "population": 38577
+    "population": 27340
   },
   {
     "id": 13,
     "department_id": 11,
-    "name": "Juan E. O´Leary",
-    "population": 25880
+    "code": "1007",
+    "name": "Juan E. O'Leary",
+    "population": 16092
   },
   {
     "id": 14,
     "department_id": 11,
+    "code": "1010",
     "name": "Los Cedrales",
-    "population": 10347
+    "population": 7258
   },
   {
     "id": 15,
     "department_id": 11,
+    "code": "1017",
     "name": "Mbaracayú",
-    "population": 8886
+    "population": 6406
   },
   {
     "id": 16,
     "department_id": 11,
+    "code": "1011",
     "name": "Minga Guazú",
-    "population": 89129
+    "population": 81072
   },
   {
     "id": 17,
     "department_id": 11,
+    "code": "1016",
     "name": "Minga Porá",
-    "population": 14920
+    "population": 11959
   },
   {
     "id": 18,
     "department_id": 11,
+    "code": "1014",
     "name": "Naranjal",
-    "population": 6148
+    "population": 6608
   },
   {
     "id": 19,
     "department_id": 11,
+    "code": "1008",
     "name": "Ñacunday",
-    "population": 9544
+    "population": 6468
   },
   {
     "id": 20,
     "department_id": 11,
+    "code": "1002",
     "name": "Presidente Franco",
-    "population": 101720
+    "population": 88744
   },
   {
     "id": 21,
     "department_id": 11,
+    "code": "1018",
     "name": "San Alberto",
-    "population": 12144
+    "population": 11162
   },
   {
     "id": 22,
     "department_id": 11,
+    "code": "1012",
     "name": "San Cristóbal",
-    "population": 11021
+    "population": 8563
   },
   {
     "id": 23,
     "department_id": 11,
+    "code": "1020",
     "name": "Santa Fe del Paraná",
-    "population": 4331
+    "population": 3981
   },
   {
     "id": 24,
     "department_id": 11,
+    "code": "1013",
     "name": "Santa Rita",
-    "population": 32610
+    "population": 27249
   },
   {
     "id": 25,
     "department_id": 11,
+    "code": "1015",
     "name": "Santa Rosa del Monday",
-    "population": 7444
+    "population": 5923
   },
   {
     "id": 26,
     "department_id": 11,
+    "code": "1021",
     "name": "Tavapy",
-    "population": 8394
+    "population": 6903
   },
   {
     "id": 27,
     "department_id": 11,
-    "name": "Colonia Yguazú",
-    "population": 11264
+    "code": "1009",
+    "name": "Yguazú",
+    "population": 8131
   },
   {
     "id": 28,
     "department_id": 13,
-    "name": "Bella Vista Norte",
-    "population": 16859
+    "code": "1302",
+    "name": "Bella Vista",
+    "population": 12027
   },
   {
     "id": 29,
     "department_id": 13,
+    "code": "1303",
     "name": "Capitán Bado",
-    "population": 18929
+    "population": 18851
   },
   {
     "id": 30,
     "department_id": 13,
+    "code": "1301",
     "name": "Pedro Juan Caballero",
-    "population": 120576
+    "population": 127437
   },
   {
     "id": 31,
     "department_id": 13,
-    "name": "Zanja Pytá",
-    "population": 7767
+    "code": "1304",
+    "name": "Zanja Pytã",
+    "population": 5419
   },
   {
     "id": 32,
     "department_id": 13,
+    "code": "1305",
     "name": "Karapaí",
-    "population": 4555
+    "population": 4988
   },
   {
     "id": 33,
     "department_id": 16,
+    "code": "1604",
     "name": "Filadelfia",
-    "population": 18641
+    "population": 20595
   },
   {
     "id": 34,
     "department_id": 16,
+    "code": "1605",
     "name": "Loma Plata",
-    "population": 16787
+    "population": 20545
   },
   {
     "id": 35,
     "department_id": 16,
-    "name": "Mcal. Estigarribia",
-    "population": 28870
+    "code": "1602",
+    "name": "Mariscal José Félix Estigarribia",
+    "population": 13174
   },
   {
     "id": 36,
     "department_id": 6,
+    "code": "0502",
     "name": "Caaguazú",
-    "population": 126091
+    "population": 98200
   },
   {
     "id": 37,
     "department_id": 6,
+    "code": "0503",
     "name": "Carayaó",
-    "population": 15982
+    "population": 10832
   },
   {
     "id": 38,
     "department_id": 6,
-    "name": "Cnel. Oviedo",
-    "population": 121626
+    "code": "0501",
+    "name": "Coronel Oviedo",
+    "population": 98323
   },
   {
     "id": 39,
     "department_id": 6,
-    "name": "Doctor Cecilio Báez",
-    "population": 7922
+    "code": "0504",
+    "name": "Dr. Cecilio Báez",
+    "population": 4812
   },
   {
     "id": 40,
     "department_id": 6,
-    "name": "Doctor Juan Eulogio Estigarribia - Campo 9",
-    "population": 38481
-  },
-  {
-    "id": 41,
-    "department_id": 6,
-    "name": "Campo 9",
-    "population": 38481
+    "code": "0512",
+    "name": "Dr. J. Eulogio Estigarribia",
+    "population": 38894
   },
   {
     "id": 42,
     "department_id": 6,
-    "name": "Doctor Juan Manuel Frutos",
-    "population": 24621
+    "code": "0506",
+    "name": "Dr. Juan Manuel Frutos",
+    "population": 20451
   },
   {
     "id": 43,
     "department_id": 6,
+    "code": "0515",
     "name": "José Domingo Ocampos",
-    "population": 11238
+    "population": 7459
   },
   {
     "id": 44,
     "department_id": 6,
+    "code": "0517",
     "name": "La Pastora",
-    "population": 5328
+    "population": 3294
   },
   {
     "id": 45,
     "department_id": 6,
-    "name": "Mcal. Francisco S. López",
-    "population": 7081
+    "code": "0516",
+    "name": "Mariscal Francisco Solano López",
+    "population": 5338
   },
   {
     "id": 46,
     "department_id": 6,
+    "code": "0508",
     "name": "Nueva Londres",
-    "population": 5020
+    "population": 3594
   },
   {
     "id": 47,
     "department_id": 6,
+    "code": "0522",
     "name": "Nueva Toledo",
-    "population": 5102
+    "population": 4826
   },
   {
     "id": 48,
     "department_id": 6,
+    "code": "0514",
     "name": "Raúl Arsenio Oviedo",
-    "population": 17205
+    "population": 12543
   },
   {
     "id": 49,
     "department_id": 6,
+    "code": "0507",
     "name": "Repatriación",
-    "population": 33303
+    "population": 24459
   },
   {
     "id": 50,
     "department_id": 6,
-    "name": "R. I. Tres Corrales",
-    "population": 9478
+    "code": "0513",
+    "name": "R.I. 3 Corrales",
+    "population": 6021
   },
   {
     "id": 51,
     "department_id": 6,
+    "code": "0509",
     "name": "San Joaquín",
-    "population": 17983
+    "population": 11949
   },
   {
     "id": 52,
     "department_id": 6,
+    "code": "0510",
     "name": "San José de los Arroyos",
-    "population": 19779
+    "population": 13926
   },
   {
     "id": 53,
     "department_id": 6,
-    "name": "Mbutuy",
-    "population": 13047
+    "code": "0505",
+    "name": "Santa Rosa del Mbutuy",
+    "population": 8467
   },
   {
     "id": 54,
     "department_id": 6,
+    "code": "0519",
     "name": "Simón Bolívar",
-    "population": 6286
+    "population": 4740
   },
   {
     "id": 55,
     "department_id": 6,
+    "code": "0521",
     "name": "Tembiaporá",
-    "population": 14654
+    "population": 12877
   },
   {
     "id": 56,
     "department_id": 6,
-    "name": "Tres de Febrero",
-    "population": 10038
+    "code": "0518",
+    "name": "3 de Febrero",
+    "population": 7492
   },
   {
     "id": 57,
     "department_id": 6,
+    "code": "0520",
     "name": "Vaquería",
-    "population": 11866
+    "population": 10498
   },
   {
     "id": 58,
     "department_id": 6,
+    "code": "0511",
     "name": "Yhú",
-    "population": 35023
+    "population": 22524
   },
   {
     "id": 59,
     "department_id": 7,
+    "code": "0611",
     "name": "3 de Mayo",
-    "population": 18770
+    "population": 12923
   },
   {
     "id": 60,
     "department_id": 7,
+    "code": "0602",
     "name": "Abaí",
-    "population": 32538
+    "population": 21964
   },
   {
     "id": 61,
     "department_id": 7,
+    "code": "0603",
     "name": "Buena Vista",
-    "population": 6227
+    "population": 4296
   },
   {
     "id": 62,
     "department_id": 7,
+    "code": "0601",
     "name": "Caazapá",
-    "population": 26377
+    "population": 23654
   },
   {
     "id": 63,
     "department_id": 7,
-    "name": "Doctor Moisés S. Bertoni",
-    "population": 5770
+    "code": "0604",
+    "name": "Dr. Moisés S. Bertoni",
+    "population": 3815
   },
   {
     "id": 64,
     "department_id": 7,
-    "name": "Fulgencio Yegros",
-    "population": 6902
+    "code": "0609",
+    "name": "Yegros",
+    "population": 5072
   },
   {
     "id": 65,
     "department_id": 7,
-    "name": "General Higinio Morínigo",
-    "population": 6314
+    "code": "0605",
+    "name": "Gral. Higinio Morínigo",
+    "population": 4728
   },
   {
     "id": 66,
     "department_id": 7,
+    "code": "0606",
     "name": "Maciel",
-    "population": 4853
+    "population": 3461
   },
   {
     "id": 67,
     "department_id": 7,
+    "code": "0607",
     "name": "San Juan Nepomuceno",
-    "population": 38336
+    "population": 28233
   },
   {
     "id": 68,
     "department_id": 7,
+    "code": "0608",
     "name": "Tavaí",
-    "population": 18359
+    "population": 16409
   },
   {
     "id": 69,
     "department_id": 7,
+    "code": "0610",
     "name": "Yuty",
-    "population": 22590
+    "population": 14924
   },
   {
     "id": 71,
     "department_id": 14,
+    "code": "1402",
     "name": "Corpus Christi",
-    "population": 9942
+    "population": 7739
   },
   {
     "id": 72,
     "department_id": 14,
-    "name": "Curuguaty",
-    "population": 55417
+    "code": "1403",
+    "name": "Villa Curuguaty",
+    "population": 33561
   },
   {
     "id": 73,
     "department_id": 14,
-    "name": "Gral. Francisco Caballero Álvarez",
-    "population": 11963
+    "code": "1407",
+    "name": "Francisco Caballero Álvarez",
+    "population": 7842
   },
   {
     "id": 74,
     "department_id": 14,
+    "code": "1405",
     "name": "Itanará",
-    "population": 3320
+    "population": 2191
   },
   {
     "id": 75,
     "department_id": 14,
+    "code": "1408",
     "name": "Katueté",
-    "population": 8763
+    "population": 10774
   },
   {
     "id": 76,
     "department_id": 14,
-    "name": "La Paloma",
-    "population": 8899
+    "code": "1409",
+    "name": "La Paloma del Espíritu Santo",
+    "population": 7284
   },
   {
     "id": 77,
     "department_id": 14,
+    "code": "1414",
     "name": "Maracaná",
-    "population": 17550
+    "population": 15357
   },
   {
     "id": 78,
     "department_id": 14,
+    "code": "1410",
     "name": "Nueva Esperanza",
-    "population": 12864
+    "population": 11069
   },
   {
     "id": 79,
     "department_id": 14,
+    "code": "1401",
     "name": "Salto del Guairá",
-    "population": 35493
+    "population": 28553
   },
   {
     "id": 80,
     "department_id": 14,
+    "code": "1404",
     "name": "Villa Ygatimí",
-    "population": 17217
+    "population": 13074
   },
   {
     "id": 81,
     "department_id": 14,
+    "code": "1411",
     "name": "Yasy Cañy",
-    "population": 27568
+    "population": 20399
   },
   {
     "id": 82,
     "department_id": 14,
-    "name": "Ybyrarovaná",
-    "population": 14096
+    "code": "1412",
+    "name": "Ybyrarobaná",
+    "population": 8468
   },
   {
     "id": 83,
     "department_id": 14,
+    "code": "1406",
     "name": "Ypejhú",
-    "population": 8710
+    "population": 8607
   },
   {
     "id": 84,
     "department_id": 14,
+    "code": "1413",
     "name": "Yby Pytá",
-    "population": 11862
+    "population": 12284
   },
   {
     "id": 85,
     "department_id": 1,
+    "code": "1101",
     "name": "Areguá",
-    "population": 75858
+    "population": 70298
   },
   {
     "id": 86,
     "department_id": 1,
+    "code": "1102",
     "name": "Capiatá",
-    "population": 236828
+    "population": 236999
   },
   {
     "id": 87,
     "department_id": 1,
+    "code": "1103",
     "name": "Fernando de la Mora",
-    "population": 176943
+    "population": 110255
   },
   {
     "id": 88,
     "department_id": 1,
+    "code": "1104",
     "name": "Guarambaré",
-    "population": 36066
+    "population": 27695
   },
   {
     "id": 89,
     "department_id": 1,
+    "code": "1105",
     "name": "Itá",
-    "population": 80441
+    "population": 69049
   },
   {
     "id": 90,
     "department_id": 1,
+    "code": "1106",
     "name": "Itauguá",
-    "population": 109203
+    "population": 93213
   },
   {
     "id": 91,
     "department_id": 1,
-    "name": "J. Augusto Saldivar",
-    "population": 54290
+    "code": "1119",
+    "name": "J. Augusto Saldívar",
+    "population": 60162
   },
   {
     "id": 92,
     "department_id": 1,
+    "code": "1107",
     "name": "Lambaré",
-    "population": 179800
+    "population": 127150
   },
   {
     "id": 93,
     "department_id": 1,
+    "code": "1108",
     "name": "Limpio",
-    "population": 145740
+    "population": 139652
   },
   {
     "id": 94,
     "department_id": 1,
+    "code": "1109",
     "name": "Luque",
-    "population": 277301
+    "population": 259705
   },
   {
     "id": 95,
     "department_id": 1,
+    "code": "1110",
     "name": "Mariano Roque Alonso",
-    "population": 103759
+    "population": 85133
   },
   {
     "id": 96,
     "department_id": 1,
+    "code": "1112",
     "name": "Ñemby",
-    "population": 139691
+    "population": 116383
   },
   {
     "id": 97,
     "department_id": 1,
+    "code": "1111",
     "name": "Nueva Italia",
-    "population": 12319
+    "population": 9941
   },
   {
     "id": 98,
     "department_id": 1,
+    "code": "1113",
     "name": "San Antonio",
-    "population": 68127
+    "population": 57843
   },
   {
     "id": 99,
     "department_id": 1,
+    "code": "1114",
     "name": "San Lorenzo",
-    "population": 257530
+    "population": 225395
   },
   {
     "id": 100,
     "department_id": 1,
+    "code": "1115",
     "name": "Villa Elisa",
-    "population": 79932
+    "population": 71383
   },
   {
     "id": 101,
     "department_id": 1,
+    "code": "1116",
     "name": "Villeta",
-    "population": 40161
+    "population": 35941
   },
   {
     "id": 102,
     "department_id": 1,
+    "code": "1117",
     "name": "Ypacaraí",
-    "population": 27379
+    "population": 21030
   },
   {
     "id": 103,
     "department_id": 1,
+    "code": "1118",
     "name": "Ypané",
-    "population": 53506
+    "population": 66700
   },
   {
     "id": 104,
     "department_id": 2,
+    "code": "0112",
     "name": "Arroyito",
-    "population": 22100
+    "population": 8292
   },
   {
     "id": 105,
     "department_id": 2,
-    "name": "Azotey",
-    "population": 8920
+    "code": "0108",
+    "name": "Azote'y",
+    "population": 6731
   },
   {
     "id": 106,
     "department_id": 2,
+    "code": "0102",
     "name": "Belén",
-    "population": 12814
+    "population": 10605
   },
   {
     "id": 107,
     "department_id": 2,
+    "code": "0101",
     "name": "Concepción",
-    "population": 85876
+    "population": 73360
   },
   {
     "id": 108,
     "department_id": 2,
+    "code": "0103",
     "name": "Horqueta",
-    "population": 62008
+    "population": 39548
   },
   {
     "id": 109,
     "department_id": 2,
+    "code": "0104",
     "name": "Loreto",
-    "population": 18701
+    "population": 13580
   },
   {
     "id": 110,
     "department_id": 2,
+    "code": "0105",
     "name": "San Carlos del Apa",
-    "population": 747
+    "population": 856
   },
   {
     "id": 111,
     "department_id": 2,
+    "code": "0106",
     "name": "San Lázaro",
-    "population": 11755
+    "population": 11192
   },
   {
     "id": 112,
     "department_id": 2,
+    "code": "0107",
     "name": "Yby Yaú",
-    "population": 32067
+    "population": 19468
   },
   {
     "id": 113,
     "department_id": 2,
+    "code": "0109",
     "name": "Sargento José Félix López",
-    "population": 7083
+    "population": 6153
   },
   {
     "id": 114,
     "department_id": 2,
+    "code": "0110",
     "name": "San Alfredo",
-    "population": 5534
+    "population": 2385
   },
   {
     "id": 115,
     "department_id": 2,
+    "code": "0111",
     "name": "Paso Barreto",
-    "population": 4161
+    "population": 3988
   },
   {
     "id": 116,
     "department_id": 4,
+    "code": "0302",
     "name": "Altos",
-    "population": 14383
+    "population": 14641
   },
   {
     "id": 117,
     "department_id": 4,
+    "code": "0303",
     "name": "Arroyos y Esteros",
-    "population": 24969
+    "population": 20347
   },
   {
     "id": 118,
     "department_id": 4,
+    "code": "0304",
     "name": "Atyrá",
-    "population": 16908
+    "population": 15988
   },
   {
     "id": 119,
     "department_id": 4,
+    "code": "0301",
     "name": "Caacupé",
-    "population": 56864
+    "population": 50409
   },
   {
     "id": 120,
     "department_id": 4,
+    "code": "0305",
     "name": "Caraguatay",
-    "population": 13699
+    "population": 10143
   },
   {
     "id": 121,
     "department_id": 4,
+    "code": "0306",
     "name": "Emboscada",
-    "population": 19042
+    "population": 21182
   },
   {
     "id": 122,
     "department_id": 4,
+    "code": "0307",
     "name": "Eusebio Ayala",
-    "population": 23934
+    "population": 19334
   },
   {
     "id": 123,
     "department_id": 4,
+    "code": "0308",
     "name": "Isla Pucú",
-    "population": 7969
+    "population": 5304
   },
   {
     "id": 124,
     "department_id": 4,
+    "code": "0309",
     "name": "Itacurubí de la Cordillera",
-    "population": 11163
+    "population": 8961
   },
   {
     "id": 125,
     "department_id": 4,
+    "code": "0310",
     "name": "Juan de Mena",
-    "population": 6881
+    "population": 6341
   },
   {
     "id": 126,
     "department_id": 4,
+    "code": "0311",
     "name": "Loma Grande",
-    "population": 3531
+    "population": 3836
   },
   {
     "id": 127,
     "department_id": 4,
+    "code": "0312",
     "name": "Mbocayaty del Yhaguy",
-    "population": 4226
+    "population": 3316
   },
   {
     "id": 128,
     "department_id": 4,
+    "code": "0313",
     "name": "Nueva Colombia",
-    "population": 3908
+    "population": 4602
   },
   {
     "id": 129,
     "department_id": 4,
+    "code": "0314",
     "name": "Piribebuy",
-    "population": 28773
+    "population": 25758
   },
   {
     "id": 130,
     "department_id": 4,
+    "code": "0315",
     "name": "Primero de Marzo",
-    "population": 6775
+    "population": 4997
   },
   {
     "id": 131,
     "department_id": 4,
+    "code": "0316",
     "name": "San Bernardino",
-    "population": 11967
+    "population": 12216
   },
   {
     "id": 132,
     "department_id": 4,
+    "code": "0320",
     "name": "San José Obrero",
-    "population": 4377
+    "population": 2974
   },
   {
     "id": 133,
     "department_id": 4,
+    "code": "0317",
     "name": "Santa Elena",
-    "population": 5168
+    "population": 4346
   },
   {
     "id": 134,
     "department_id": 4,
+    "code": "0318",
     "name": "Tobatí",
-    "population": 32526
+    "population": 27435
   },
   {
     "id": 135,
     "department_id": 4,
+    "code": "0319",
     "name": "Valenzuela",
-    "population": 7017
+    "population": 5907
   },
   {
     "id": 136,
     "department_id": 5,
+    "code": "0402",
     "name": "Borja",
-    "population": 10234
+    "population": 7758
   },
   {
     "id": 137,
     "department_id": 5,
-    "name": "Colonia Independencia",
-    "population": 27201
+    "code": "0407",
+    "name": "Independencia",
+    "population": 19235
   },
   {
     "id": 138,
     "department_id": 5,
+    "code": "0404",
     "name": "Coronel Martínez",
-    "population": 6800
+    "population": 4505
   },
   {
     "id": 139,
     "department_id": 5,
-    "name": "Dr. Bottrell",
-    "population": 1722
+    "code": "0416",
+    "name": "Doctor Bottrell",
+    "population": 1321
   },
   {
     "id": 140,
     "department_id": 5,
-    "name": "Fassardi",
-    "population": 6951
+    "code": "0410",
+    "name": "José Fassardi",
+    "population": 5139
   },
   {
     "id": 141,
     "department_id": 5,
+    "code": "0405",
     "name": "Félix Pérez Cardozo",
-    "population": 6236
+    "population": 4805
   },
   {
     "id": 142,
     "department_id": 5,
-    "name": "Garay",
-    "population": 8470
+    "code": "0406",
+    "name": "Gral. Eugenio A. Garay",
+    "population": 6752
   },
   {
     "id": 143,
     "department_id": 5,
+    "code": "0408",
     "name": "Itapé",
-    "population": 7887
+    "population": 6070
   },
   {
     "id": 144,
     "department_id": 5,
+    "code": "0409",
     "name": "Iturbe",
-    "population": 9183
+    "population": 7166
   },
   {
     "id": 145,
     "department_id": 5,
+    "code": "0411",
     "name": "Mbocayaty",
-    "population": 8709
+    "population": 8003
   },
   {
     "id": 146,
     "department_id": 5,
+    "code": "0412",
     "name": "Natalicio Talavera",
-    "population": 5000
+    "population": 3843
   },
   {
     "id": 147,
     "department_id": 5,
+    "code": "0413",
     "name": "Ñumí",
-    "population": 3496
+    "population": 2864
   },
   {
     "id": 148,
     "department_id": 5,
-    "name": "Paso Yobái",
-    "population": 26798
+    "code": "0417",
+    "name": "Paso Yobai",
+    "population": 20562
   },
   {
     "id": 149,
     "department_id": 5,
+    "code": "0414",
     "name": "San Salvador",
-    "population": 2992
+    "population": 2565
   },
   {
     "id": 150,
     "department_id": 5,
+    "code": "0418",
     "name": "Tebicuary",
-    "population": 3151
+    "population": 2639
   },
   {
     "id": 151,
     "department_id": 5,
-    "name": "Troche",
-    "population": 11034
+    "code": "0403",
+    "name": "Capitán Mauricio José Troche",
+    "population": 9590
   },
   {
     "id": 152,
     "department_id": 5,
+    "code": "0401",
     "name": "Villarrica",
-    "population": 73338
+    "population": 62565
   },
   {
     "id": 153,
     "department_id": 5,
+    "code": "0415",
     "name": "Yataity",
-    "population": 4800
+    "population": 4173
   },
   {
     "id": 154,
     "department_id": 8,
+    "code": "0725",
     "name": "Alto Verá",
-    "population": 17867
+    "population": 11503
   },
   {
     "id": 155,
     "department_id": 8,
+    "code": "0702",
     "name": "Bella Vista",
-    "population": 14187
+    "population": 10447
   },
   {
     "id": 156,
     "department_id": 8,
+    "code": "0703",
     "name": "Cambyretá",
-    "population": 58412
+    "population": 47717
   },
   {
     "id": 157,
     "department_id": 8,
+    "code": "0704",
     "name": "Capitán Meza",
-    "population": 14217
+    "population": 9253
   },
   {
     "id": 158,
     "department_id": 8,
+    "code": "0705",
     "name": "Capitán Miranda",
-    "population": 13644
+    "population": 9528
   },
   {
     "id": 159,
     "department_id": 8,
+    "code": "0709",
     "name": "Carlos Antonio López",
-    "population": 19832
+    "population": 13792
   },
   {
     "id": 160,
     "department_id": 8,
+    "code": "0707",
     "name": "Carmen del Paraná",
-    "population": 8855
+    "population": 6417
   },
   {
     "id": 161,
     "department_id": 8,
+    "code": "0708",
     "name": "Coronel Bogado",
-    "population": 21060
+    "population": 17192
   },
   {
     "id": 162,
     "department_id": 8,
+    "code": "0723",
     "name": "Edelira",
-    "population": 24345
+    "population": 17362
   },
   {
     "id": 163,
     "department_id": 8,
+    "code": "0701",
     "name": "Encarnación",
-    "population": 134059
+    "population": 106842
   },
   {
     "id": 164,
     "department_id": 8,
+    "code": "0711",
     "name": "Fram",
-    "population": 10200
+    "population": 8357
   },
   {
     "id": 165,
     "department_id": 8,
+    "code": "0712",
     "name": "General Artigas",
-    "population": 13131
+    "population": 8623
   },
   {
     "id": 166,
     "department_id": 8,
+    "code": "0713",
     "name": "General Delgado",
-    "population": 8007
+    "population": 5695
   },
   {
     "id": 167,
     "department_id": 8,
+    "code": "0714",
     "name": "Hohenau",
-    "population": 15092
+    "population": 12809
   },
   {
     "id": 168,
     "department_id": 8,
+    "code": "0730",
     "name": "Itapúa Poty",
-    "population": 16924
+    "population": 9273
   },
   {
     "id": 169,
     "department_id": 8,
+    "code": "0715",
     "name": "Jesús",
-    "population": 6387
+    "population": 5197
   },
   {
     "id": 170,
     "department_id": 8,
-    "name": "Colonia La Paz",
-    "population": 3334
+    "code": "0726",
+    "name": "La Paz",
+    "population": 2669
   },
   {
     "id": 171,
     "department_id": 8,
+    "code": "0716",
     "name": "José Leandro Oviedo",
-    "population": 4852
+    "population": 2417
   },
   {
     "id": 172,
     "department_id": 8,
-    "name": "Mayor Otaño",
-    "population": 15515
+    "code": "0718",
+    "name": "Mayor Julio Dionisio Otaño",
+    "population": 10101
   },
   {
     "id": 173,
     "department_id": 8,
+    "code": "0710",
     "name": "Natalio",
-    "population": 21248
+    "population": 14865
   },
   {
     "id": 174,
     "department_id": 8,
+    "code": "0706",
     "name": "Nueva Alborada",
-    "population": 7857
+    "population": 4896
   },
   {
     "id": 175,
     "department_id": 8,
+    "code": "0717",
     "name": "Obligado",
-    "population": 16936
+    "population": 13606
   },
   {
     "id": 176,
     "department_id": 8,
+    "code": "0729",
     "name": "Pirapó",
-    "population": 9201
+    "population": 6075
   },
   {
     "id": 177,
     "department_id": 8,
+    "code": "0719",
     "name": "San Cosme y Damián",
-    "population": 10002
+    "population": 7397
   },
   {
     "id": 178,
     "department_id": 8,
+    "code": "0728",
     "name": "San Juan del Paraná",
-    "population": 9693
+    "population": 9083
   },
   {
     "id": 179,
     "department_id": 8,
+    "code": "0720",
     "name": "San Pedro del Paraná",
-    "population": 33729
+    "population": 22318
   },
   {
     "id": 180,
     "department_id": 8,
+    "code": "0721",
     "name": "San Rafael del Paraná",
-    "population": 22936
+    "population": 14166
   },
   {
     "id": 181,
     "department_id": 8,
-    "name": "Tomás Romero Pereira (Maria Auxiliadora)",
-    "population": 29978
+    "code": "0724",
+    "name": "Tomás Romero Pereira",
+    "population": 25419
   },
   {
     "id": 182,
     "department_id": 8,
+    "code": "0722",
     "name": "Trinidad",
-    "population": 9651
+    "population": 7972
   },
   {
     "id": 183,
     "department_id": 8,
+    "code": "0727",
     "name": "Yatytay",
-    "population": 13305
+    "population": 8651
   },
   {
     "id": 184,
     "department_id": 9,
+    "code": "0802",
     "name": "Ayolas",
-    "population": 18594
+    "population": 17337
   },
   {
     "id": 185,
     "department_id": 9,
+    "code": "0803",
     "name": "San Ignacio",
-    "population": 50123
+    "population": 29430
   },
   {
     "id": 186,
     "department_id": 9,
-    "name": "San Juan Bautista",
-    "population": 32062
+    "code": "0801",
+    "name": "San Juan Bautista de las Misiones",
+    "population": 20979
   },
   {
     "id": 187,
     "department_id": 9,
+    "code": "0804",
     "name": "San Miguel",
-    "population": 5949
+    "population": 5116
   },
   {
     "id": 188,
     "department_id": 9,
+    "code": "0805",
     "name": "San Patricio",
-    "population": 3735
+    "population": 3193
   },
   {
     "id": 189,
     "department_id": 9,
+    "code": "0806",
     "name": "Santa María",
-    "population": 8858
+    "population": 7481
   },
   {
     "id": 190,
     "department_id": 9,
-    "name": "Santa Rosa de Lima",
-    "population": 18450
+    "code": "0807",
+    "name": "Santa Rosa",
+    "population": 16403
   },
   {
     "id": 191,
     "department_id": 9,
+    "code": "0808",
     "name": "Santiago",
-    "population": 6581
+    "population": 5995
   },
   {
     "id": 192,
     "department_id": 9,
+    "code": "0809",
     "name": "Villa Florida",
-    "population": 3570
+    "population": 3066
   },
   {
     "id": 193,
     "department_id": 9,
+    "code": "0810",
     "name": "Yabebyry",
-    "population": 2715
+    "population": 2142
   },
   {
     "id": 194,
     "department_id": 12,
+    "code": "1202",
     "name": "Alberdi",
-    "population": 9356
+    "population": 7536
   },
   {
     "id": 195,
     "department_id": 12,
+    "code": "1203",
     "name": "Cerrito",
-    "population": 5662
+    "population": 4340
   },
   {
     "id": 196,
     "department_id": 12,
+    "code": "1204",
     "name": "Desmochados",
-    "population": 1794
+    "population": 1171
   },
   {
     "id": 197,
     "department_id": 12,
-    "name": "General José Eduvigis Díaz",
-    "population": 4032
+    "code": "1205",
+    "name": "Gral. José Eduvigis Díaz",
+    "population": 3164
   },
   {
     "id": 198,
     "department_id": 12,
-    "name": "Guazú Cuá",
-    "population": 2186
+    "code": "1206",
+    "name": "Guazú-Cuá",
+    "population": 1393
   },
   {
     "id": 199,
     "department_id": 12,
+    "code": "1207",
     "name": "Humaitá",
-    "population": 3098
+    "population": 2391
   },
   {
     "id": 200,
     "department_id": 12,
+    "code": "1208",
     "name": "Isla Umbú",
-    "population": 3015
+    "population": 2166
   },
   {
     "id": 201,
     "department_id": 12,
+    "code": "1209",
     "name": "Laureles",
-    "population": 3523
+    "population": 2323
   },
   {
     "id": 202,
     "department_id": 12,
-    "name": "Mayor José J. Martínez",
-    "population": 4258
+    "code": "1210",
+    "name": "Mayor José Dejesús Martínez",
+    "population": 3037
   },
   {
     "id": 203,
     "department_id": 12,
+    "code": "1211",
     "name": "Paso de Patria",
-    "population": 2123
+    "population": 1809
   },
   {
     "id": 204,
     "department_id": 12,
+    "code": "1201",
     "name": "Pilar",
-    "population": 32810
+    "population": 34741
   },
   {
     "id": 205,
     "department_id": 12,
-    "name": "San Juan Bautista del Ñeembucú",
-    "population": 5903
+    "code": "1212",
+    "name": "San Juan Bautista de Ñeembucú",
+    "population": 3803
   },
   {
     "id": 206,
     "department_id": 12,
+    "code": "1213",
     "name": "Tacuaras",
-    "population": 3902
+    "population": 2717
   },
   {
     "id": 207,
     "department_id": 12,
+    "code": "1214",
     "name": "Villa Franca",
-    "population": 1368
+    "population": 1138
   },
   {
     "id": 208,
     "department_id": 12,
+    "code": "1216",
     "name": "Villalbín",
-    "population": 2469
+    "population": 1613
   },
   {
     "id": 209,
     "department_id": 12,
+    "code": "1215",
     "name": "Villa Oliva",
-    "population": 3791
+    "population": 3377
   },
   {
     "id": 210,
     "department_id": 10,
+    "code": "0902",
     "name": "Acahay",
-    "population": 16296
+    "population": 12646
   },
   {
     "id": 211,
     "department_id": 10,
+    "code": "0903",
     "name": "Caapucú",
-    "population": 8428
+    "population": 6045
   },
   {
     "id": 212,
     "department_id": 10,
+    "code": "0905",
     "name": "Carapeguá",
-    "population": 36360
+    "population": 29351
   },
   {
     "id": 213,
     "department_id": 10,
+    "code": "0906",
     "name": "Escobar",
-    "population": 8691
+    "population": 4747
   },
   {
     "id": 214,
     "department_id": 10,
-    "name": "Gral. Bernardino Caballero",
-    "population": 7277
+    "code": "0904",
+    "name": "Caballero",
+    "population": 4795
   },
   {
     "id": 215,
     "department_id": 10,
+    "code": "0907",
     "name": "La Colmena",
-    "population": 5821
+    "population": 5254
   },
   {
     "id": 216,
     "department_id": 10,
+    "code": "0918",
     "name": "María Antonia",
-    "population": 3019
+    "population": 2968
   },
   {
     "id": 217,
     "department_id": 10,
+    "code": "0908",
     "name": "Mbuyapey",
-    "population": 14609
+    "population": 6838
   },
   {
     "id": 218,
     "department_id": 10,
+    "code": "0901",
     "name": "Paraguarí",
-    "population": 24092
+    "population": 20678
   },
   {
     "id": 219,
     "department_id": 10,
+    "code": "0909",
     "name": "Pirayú",
-    "population": 17853
+    "population": 17419
   },
   {
     "id": 220,
     "department_id": 10,
+    "code": "0910",
     "name": "Quiindy",
-    "population": 21480
+    "population": 14488
   },
   {
     "id": 221,
     "department_id": 10,
+    "code": "0911",
     "name": "Quyquyhó",
-    "population": 7508
+    "population": 4589
   },
   {
     "id": 222,
     "department_id": 10,
-    "name": "San Roque González de Santa Cruz",
-    "population": 12290
+    "code": "0912",
+    "name": "Roque González de Santa Cruz",
+    "population": 9637
   },
   {
     "id": 223,
     "department_id": 10,
-    "name": "Sapucai",
-    "population": 6816
+    "code": "0913",
+    "name": "Sapucái",
+    "population": 5218
   },
   {
     "id": 224,
     "department_id": 10,
-    "name": "Tebicuarymí",
-    "population": 4607
+    "code": "0914",
+    "name": "Tebicuary-mí",
+    "population": 3225
   },
   {
     "id": 225,
     "department_id": 10,
+    "code": "0915",
     "name": "Yaguarón",
-    "population": 31707
+    "population": 29242
   },
   {
     "id": 226,
     "department_id": 10,
+    "code": "0916",
     "name": "Ybycuí",
-    "population": 24964
+    "population": 17972
   },
   {
     "id": 227,
     "department_id": 10,
+    "code": "0917",
     "name": "Ybytymí",
-    "population": 7425
+    "population": 5360
   },
   {
     "id": 228,
     "department_id": 15,
+    "code": "1502",
     "name": "Benjamín Aceval",
-    "population": 20377
+    "population": 22008
   },
   {
     "id": 229,
     "department_id": 15,
-    "name": "Dr. José Falcón",
-    "population": 4142
+    "code": "1506",
+    "name": "José Falcón",
+    "population": 3693
   },
   {
     "id": 230,
     "department_id": 15,
+    "code": "1509",
     "name": "General José María Bruguez",
-    "population": 3281
+    "population": 2491
   },
   {
     "id": 231,
     "department_id": 15,
+    "code": "1505",
     "name": "Nanawa",
-    "population": 5954
-  },
-  {
-    "id": 232,
-    "department_id": 15,
-    "name": "Colonia Paratodo",
-    "population": null
-  },
-  {
-    "id": 233,
-    "department_id": 15,
-    "name": "Pozo Colorado",
-    "population": 19890
+    "population": 6005
   },
   {
     "id": 234,
     "department_id": 15,
+    "code": "1503",
     "name": "Puerto Pinasco",
-    "population": 10436
+    "population": 9241
   },
   {
     "id": 235,
     "department_id": 15,
-    "name": "Tte. Irala Fernández",
-    "population": 26457
+    "code": "1507",
+    "name": "Tte. 1° Manuel Irala Fernández",
+    "population": 20145
   },
   {
     "id": 236,
     "department_id": 15,
-    "name": "Esteban Martínez",
-    "population": 3386
+    "code": "1508",
+    "name": "Teniente Esteban Martínez",
+    "population": 2743
   },
   {
     "id": 237,
     "department_id": 15,
+    "code": "1504",
     "name": "Villa Hayes",
-    "population": 49328
+    "population": 47967
   },
   {
     "id": 238,
     "department_id": 3,
+    "code": "0202",
     "name": "Antequera",
-    "population": 4232
+    "population": 4250
   },
   {
     "id": 239,
     "department_id": 3,
+    "code": "0217",
     "name": "Capiibary",
-    "population": 46732
+    "population": 30570
   },
   {
     "id": 240,
     "department_id": 3,
+    "code": "0203",
     "name": "Choré",
-    "population": 29798
+    "population": 23548
   },
   {
     "id": 241,
     "department_id": 3,
+    "code": "0204",
     "name": "General Elizardo Aquino",
-    "population": 24224
+    "population": 16971
   },
   {
     "id": 242,
     "department_id": 3,
-    "name": "General Isidoro Resquín",
-    "population": 25253
+    "code": "0214",
+    "name": "General Francisco Isidoro Resquín",
+    "population": 10019
   },
   {
     "id": 243,
     "department_id": 3,
-    "name": "Guayaibí",
-    "population": 30884
+    "code": "0216",
+    "name": "Guajayvi",
+    "population": 28214
   },
   {
     "id": 244,
     "department_id": 3,
+    "code": "0205",
     "name": "Itacurubí del Rosario",
-    "population": 11743
+    "population": 10507
   },
   {
     "id": 245,
     "department_id": 3,
+    "code": "0220",
     "name": "Liberación",
-    "population": 24589
+    "population": 19100
   },
   {
     "id": 246,
     "department_id": 3,
+    "code": "0206",
     "name": "Lima",
-    "population": 12241
+    "population": 10303
   },
   {
     "id": 248,
     "department_id": 3,
+    "code": "0207",
     "name": "Nueva Germania",
-    "population": 6892
+    "population": 5690
   },
   {
     "id": 249,
     "department_id": 3,
+    "code": "0208",
     "name": "San Estanislao",
-    "population": 55137
+    "population": 46405
   },
   {
     "id": 250,
     "department_id": 3,
+    "code": "0209",
     "name": "San Pablo",
-    "population": 3724
+    "population": 3415
   },
   {
     "id": 251,
     "department_id": 3,
-    "name": "San Pedro de Ycuamandiyú",
-    "population": 35021
+    "code": "0201",
+    "name": "San Pedro del Ycuamandyyú",
+    "population": 32267
   },
   {
     "id": 252,
     "department_id": 3,
+    "code": "0221",
     "name": "San Vicente Pancholo",
-    "population": 7896
+    "population": 11571
   },
   {
     "id": 253,
     "department_id": 3,
+    "code": "0218",
     "name": "Santa Rosa del Aguaray",
-    "population": 41249
+    "population": 39643
   },
   {
     "id": 254,
     "department_id": 3,
+    "code": "0210",
     "name": "Tacuatí",
-    "population": 16014
+    "population": 13847
   },
   {
     "id": 255,
     "department_id": 3,
+    "code": "0211",
     "name": "Unión",
-    "population": 7117
+    "population": 5032
   },
   {
     "id": 256,
     "department_id": 3,
+    "code": "0212",
     "name": "25 de Diciembre",
-    "population": 10246
+    "population": 8703
   },
   {
     "id": 257,
     "department_id": 3,
+    "code": "0213",
     "name": "Villa del Rosario",
-    "population": 11069
+    "population": 8617
   },
   {
     "id": 258,
     "department_id": 3,
+    "code": "0215",
     "name": "Yataity del Norte",
-    "population": 12671
+    "population": 10113
   },
   {
     "id": 259,
     "department_id": 3,
-    "name": "Yrybucuá",
-    "population": 15765
+    "code": "0219",
+    "name": "Yrybucua",
+    "population": 12271
+  },
+  {
+    "id": 260,
+    "department_id": 2,
+    "code": "0113",
+    "name": "Paso Horqueta",
+    "population": 7646
+  },
+  {
+    "id": 261,
+    "department_id": 2,
+    "code": "0114",
+    "name": "Itacuá",
+    "population": 2377
+  },
+  {
+    "id": 262,
+    "department_id": 3,
+    "code": "0222",
+    "name": "San José del Rosario",
+    "population": 4119
+  },
+  {
+    "id": 263,
+    "department_id": 13,
+    "code": "1306",
+    "name": "Cerro Corá",
+    "population": 10690
+  },
+  {
+    "id": 264,
+    "department_id": 14,
+    "code": "1415",
+    "name": "Puerto Adela",
+    "population": 1326
+  },
+  {
+    "id": 265,
+    "department_id": 14,
+    "code": "1416",
+    "name": "Laurel",
+    "population": 2586
+  },
+  {
+    "id": 266,
+    "department_id": 15,
+    "code": "1510",
+    "name": "Campo Aceval",
+    "population": 5848
+  },
+  {
+    "id": 267,
+    "department_id": 15,
+    "code": "1511",
+    "name": "Nueva Asunción",
+    "population": 3172
+  },
+  {
+    "id": 268,
+    "department_id": 16,
+    "code": "1606",
+    "name": "Boquerón",
+    "population": 16764
   }
 ]

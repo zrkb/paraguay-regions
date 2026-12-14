@@ -1,87 +1,110 @@
 [
   {
     "id": 1,
+    "code": "11",
     "name": "Central",
     "capital": "Areguá"
   },
   {
     "id": 2,
+    "code": "01",
     "name": "Concepción",
     "capital": "Concepción"
   },
   {
     "id": 3,
+    "code": "02",
     "name": "San Pedro",
-    "capital": "San Pedro de Ycuamandiyú"
+    "capital": "San Pedro del Ycuamandyyú"
   },
   {
     "id": 4,
-    "name": "Coordillera",
+    "code": "03",
+    "name": "Cordillera",
     "capital": "Caacupé"
   },
   {
     "id": 5,
+    "code": "04",
     "name": "Guairá",
-    "capital": "Villarica"
+    "capital": "Villarrica"
   },
   {
     "id": 6,
+    "code": "05",
     "name": "Caaguazú",
     "capital": "Coronel Oviedo"
   },
   {
     "id": 7,
+    "code": "06",
     "name": "Caazapá",
     "capital": "Caazapá"
   },
   {
     "id": 8,
+    "code": "07",
     "name": "Itapúa",
     "capital": "Encarnación"
   },
   {
     "id": 9,
+    "code": "08",
     "name": "Misiones",
-    "capital": "San Juan Bautista"
+    "capital": "San Juan Bautista de las Misiones"
   },
   {
     "id": 10,
+    "code": "09",
     "name": "Paraguarí",
     "capital": "Paraguarí"
   },
   {
     "id": 11,
+    "code": "10",
     "name": "Alto Paraná",
     "capital": "Ciudad del Este"
   },
   {
     "id": 12,
+    "code": "12",
     "name": "Ñeembucú",
     "capital": "Pilar"
   },
   {
     "id": 13,
+    "code": "13",
     "name": "Amambay",
     "capital": "Pedro Juan Caballero"
   },
   {
     "id": 14,
+    "code": "14",
     "name": "Canindeyú",
     "capital": "Salto del Guairá"
   },
   {
     "id": 15,
+    "code": "15",
     "name": "Presidente Hayes",
     "capital": "Villa Hayes"
   },
   {
     "id": 16,
+    "code": "16",
     "name": "Boquerón",
     "capital": "Filadelfia"
   },
   {
     "id": 17,
+    "code": "17",
     "name": "Alto Paraguay",
     "capital": "Fuerte Olimpo"
+  },
+  {
+    "id": 18,
+    "code": "00",
+    "name": "Asunción",
+    "capital": "Asunción"
   }
 ]
