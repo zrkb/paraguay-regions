@@ -1,0 +1,116 @@
+name: tests
+
+on:
+  push:
+    branches: [master, '*.x']
+  pull_request:
+  schedule:
+    # Weekly, to catch breaking framework releases between commits.
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  sqlite:
+    name: PHP ${{ matrix.php }} · Laravel ${{ matrix.laravel }}
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { laravel: '8', php: '7.3', testbench: '^6.23' }
+          - { laravel: '8', php: '8.1', testbench: '^6.23' }
+          - { laravel: '9', php: '8.0', testbench: '^7.0' }
+          - { laravel: '9', php: '8.2', testbench: '^7.0' }
+          - { laravel: '10', php: '8.1', testbench: '^8.0' }
+          - { laravel: '10', php: '8.3', testbench: '^8.0' }
+          - { laravel: '11', php: '8.2', testbench: '^9.0' }
+          - { laravel: '11', php: '8.4', testbench: '^9.0' }
+          - { laravel: '12', php: '8.2', testbench: '^10.0' }
+          - { laravel: '12', php: '8.5', testbench: '^10.0' }
+          - { laravel: '13', php: '8.3', testbench: '^11.0' }
+          - { laravel: '13', php: '8.5', testbench: '^11.0' }
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: pdo_sqlite
+          coverage: none
+
+      - name: Install dependencies
+        run: |
+          composer require "laravel/framework:^${{ matrix.laravel }}.0" "orchestra/testbench:${{ matrix.testbench }}" --dev --no-interaction --no-update
+          composer update --prefer-dist --no-interaction --no-progress
+
+      - name: Run tests
+        run: vendor/bin/phpunit
+
+  databases:
+    name: ${{ matrix.database }}
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - database: mysql
+            image: mysql:8.4
+            port: 3306
+          - database: pgsql
+            image: postgres:17
+            port: 5432
+          - database: sqlsrv
+            image: mcr.microsoft.com/mssql/server:2022-latest
+            port: 1433
+
+    services:
+      database:
+        image: ${{ matrix.image }}
+        ports:
+          - ${{ matrix.port }}:${{ matrix.port }}
+        env:
+          # Throwaway credentials for the CI container only.
+          MYSQL_DATABASE: testing
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          POSTGRES_DB: testing
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          ACCEPT_EULA: 'Y'
+          MSSQL_SA_PASSWORD: Regions-Test-123
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: pdo_mysql, pdo_pgsql, sqlsrv, pdo_sqlsrv
+          coverage: none
+
+      - name: Install dependencies
+        run: composer update --prefer-dist --no-interaction --no-progress
+
+      - name: Wait for the database
+        run: |
+          for i in $(seq 1 30); do
+            nc -z 127.0.0.1 ${{ matrix.port }} && exit 0
+            sleep 2
+          done
+          exit 1
+
+      - name: Set connection
+        run: |
+          case "${{ matrix.database }}" in
+            mysql) printf 'DB_CONNECTION=mysql\nDB_DATABASE=testing\nDB_USERNAME=root\nDB_PASSWORD=\n' ;;
+            pgsql) printf 'DB_CONNECTION=pgsql\nDB_DATABASE=testing\nDB_USERNAME=postgres\nDB_PASSWORD=postgres\n' ;;
+            sqlsrv) printf 'DB_CONNECTION=sqlsrv\nDB_DATABASE=master\nDB_USERNAME=sa\nDB_PASSWORD=Regions-Test-123\nDB_TRUST_SERVER_CERTIFICATE=true\n' ;;
+          esac >> "$GITHUB_ENV"
+          printf 'DB_HOST=127.0.0.1\nDB_PORT=%s\n' "${{ matrix.port }}" >> "$GITHUB_ENV"
+
+      - name: Run tests
+        run: vendor/bin/phpunit --testsuite Feature

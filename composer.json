@@ -11,13 +11,25 @@
     ],
     "require": {
         "php": "^7.3|^8.0",
-        "illuminate/database": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
-        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0"
+        "illuminate/console": "^8.37|^9.0|^10.0|^11.0|^12.0|^13.0",
+        "illuminate/database": "^8.37|^9.0|^10.0|^11.0|^12.0|^13.0",
+        "illuminate/support": "^8.37|^9.0|^10.0|^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^6.23|^7.0|^8.0|^9.0|^10.0|^11.0"
     },
     "autoload": {
         "psr-4": {
             "Paraguay\\Regions\\": "src"
         }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Paraguay\\Regions\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
     },
     "extra": {
         "laravel": {

@@ -12,17 +12,17 @@
   {
     "id": 3,
     "name": "San Pedro",
-    "capital": "San Pedro de Ycuamandiyú"
+    "capital": "San Pedro del Ycuamandyyú"
   },
   {
     "id": 4,
-    "name": "Coordillera",
+    "name": "Cordillera",
     "capital": "Caacupé"
   },
   {
     "id": 5,
     "name": "Guairá",
-    "capital": "Villarica"
+    "capital": "Villarrica"
   },
   {
     "id": 6,
@@ -42,7 +42,7 @@
   {
     "id": 9,
     "name": "Misiones",
-    "capital": "San Juan Bautista"
+    "capital": "San Juan Bautista de las Misiones"
   },
   {
     "id": 10,
@@ -83,5 +83,10 @@
     "id": 17,
     "name": "Alto Paraguay",
     "capital": "Fuerte Olimpo"
+  },
+  {
+    "id": 18,
+    "name": "Asunción",
+    "capital": "Asunción"
   }
 ]
